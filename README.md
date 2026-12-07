@@ -1,4 +1,4 @@
-# APK Feature Suite
+# App Suite
 
 A set of **9 focused cross-platform apps** (plus a bonus) built from a catalog of 316 APKs found on a local machine. Each app covers one feature category and includes the deepened, feasible features from that category.
 
