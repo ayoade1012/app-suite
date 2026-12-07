@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#1a1025" />
+  <title>SketchStudio</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="brand"><span class="logo">✦</span><div><h1>SketchStudio</h1><p>Draw, edit, create</p></div></div>
+      <nav class="tabs">
+        <button class="tab active" data-tab="mandala">Mandala Draw</button>
+        <button class="tab" data-tab="photo">Photo Editor</button>
+      </nav>
+      <button id="installBtn" class="ghost hidden">Install</button>
+    </header>
+
+    <main>
+      <section id="tab-mandala" class="panel active">
+        <div class="workspace">
+          <div class="toolbar card">
+            <h3>Brush</h3>
+            <label>Color <input id="mColor" type="color" value="#7c9cff"></label>
+            <label>Size <span id="mSizeVal">3</span><input id="mSize" type="range" min="1" max="40" value="3"></label>
+            <label>Segments <span id="mSegVal">12</span><input id="mSeg" type="range" min="2" max="48" value="12"></label>
+            <label class="check"><input id="mMirror" type="checkbox" checked> Mirror</label>
+            <label class="check"><input id="mFill" type="checkbox"> Fill on release</label>
+            <label>Background <input id="mBg" type="color" value="#0f1220"></label>
+            <div class="btns">
+              <button id="mUndo" class="secondary">Undo</button>
+              <button id="mClear" class="secondary">Clear</button>
+              <button id="mSave" class="primary">Save PNG</button>
+            </div>
+            <p class="hint">Draw on the canvas. Strokes are repeated around the center for mandala symmetry.</p>
+          </div>
+          <div class="canvas-wrap card">
+            <canvas id="mandala" width="900" height="900"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-photo" class="panel">
+        <div class="workspace">
+          <div class="toolbar card">
+            <h3>Image</h3>
+            <label class="file">Open image<input id="pFile" type="file" accept="image/*" hidden></label>
+            <label>Brightness <span id="pBVal">100</span><input id="pB" type="range" min="0" max="200" value="100"></label>
+            <label>Contrast <span id="pCVal">100</span><input id="pC" type="range" min="0" max="200" value="100"></label>
+            <label>Saturate <span id="pSVal">100</span><input id="pS" type="range" min="0" max="200" value="100"></label>
+            <label>Grayscale <span id="pGVal">0</span><input id="pG" type="range" min="0" max="100" value="0"></label>
+            <label>Blur <span id="pBlVal">0</span><input id="pBl" type="range" min="0" max="10" value="0" step="0.5"></label>
+            <label>Hue rotate <span id="pHVal">0</span><input id="pH" type="range" min="0" max="360" value="0"></label>
+            <div class="btns">
+              <button id="pReset" class="secondary">Reset</button>
+              <button id="pSave" class="primary">Export PNG</button>
+            </div>
+            <p class="hint">Edits are non-destructive filters applied on export.</p>
+          </div>
+          <div class="canvas-wrap card">
+            <canvas id="photoCanvas" width="1000" height="700"></canvas>
+            <p id="photoEmpty" class="empty">Open an image to start editing.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

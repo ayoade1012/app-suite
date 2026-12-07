@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#102018" />
+  <title>FocusKit</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="brand"><span class="logo">▣</span><div><h1>FocusKit</h1><p>Notes, scan, and quick tools</p></div></div>
+      <nav class="tabs">
+        <button class="tab active" data-tab="notes">Notes</button>
+        <button class="tab" data-tab="scan">Scan to PDF</button>
+        <button class="tab" data-tab="tools">Quick Tools</button>
+      </nav>
+    </header>
+    <main>
+      <section id="tab-notes" class="panel active">
+        <div class="workspace">
+          <div class="card list-pane">
+            <div class="row between"><h3>Notes</h3><button id="newNote" class="primary">New note</button></div>
+            <div id="notesList" class="notes-list"></div>
+          </div>
+          <div class="card editor-pane">
+            <input id="noteTitle" class="title-input" placeholder="Note title" />
+            <textarea id="noteBody" placeholder="Write your note..."></textarea>
+            <div class="row between">
+              <span id="noteMeta" class="hint">No note selected.</span>
+              <div class="row"><button id="deleteNote" class="secondary">Delete</button><button id="saveNote" class="primary">Save</button></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-scan" class="panel">
+        <div class="workspace">
+          <div class="card toolbar">
+            <h3>Pages</h3>
+            <label class="file">Add images<input id="scanFiles" type="file" accept="image/*" multiple hidden></label>
+            <label class="file">Camera capture<input id="scanCam" type="file" accept="image/*" capture="environment" hidden></label>
+            <button id="scanClear" class="secondary">Clear all</button>
+            <button id="scanPrint" class="primary">Export / Print PDF</button>
+            <p class="hint">Add photos or scans, reorder them, then use "Export / Print PDF" (your browser's Save as PDF).</p>
+          </div>
+          <div class="card">
+            <div id="scanList" class="scan-list empty">No pages yet. Add images to build a document.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-tools" class="panel">
+        <div class="grid">
+          <div class="card">
+            <h3>Unit Converter</h3>
+            <div class="row">
+              <label class="stack">Value<input id="convVal" type="number" value="1"></label>
+              <label class="stack">From<select id="convFrom"></select></label>
+              <label class="stack">To<select id="convTo"></select></label>
+            </div>
+            <div class="result" id="convResult">—</div>
+          </div>
+          <div class="card">
+            <h3>Position Size Calculator</h3>
+            <div class="row wrap">
+              <label class="stack">Account size<input id="psAcct" type="number" value="1000"></label>
+              <label class="stack">Risk %<input id="psRisk" type="number" value="1" step="0.1"></label>
+              <label class="stack">Entry<input id="psEntry" type="number" value="100"></label>
+              <label class="stack">Stop loss<input id="psStop" type="number" value="95"></label>
+            </div>
+            <div class="result" id="psResult">—</div>
+            <p class="hint">For planning only. Not financial advice.</p>
+          </div>
+          <div class="card">
+            <h3>Quick Timer / Pomodoro</h3>
+            <div class="timer" id="timerDisplay">25:00</div>
+            <div class="row">
+              <label class="stack">Minutes<input id="timerMin" type="number" value="25" min="1"></label>
+              <button id="timerStart" class="primary">Start</button>
+              <button id="timerReset" class="secondary">Reset</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+:root{--bg:#181612;--panel:#23201a;--line:#433d32;--text:#f8f4ee;--muted:#c2b8a5;--accent:#f2c46d}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#181612,#1e1b16);color:var(--text);font-family:Inter,system-ui,sans-serif}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 24px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand{display:flex;gap:12px;align-items:center}.logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#f2c46d,#ff9a7a);display:grid;place-items:center;color:#2a1f10;font-size:22px}
+.brand h1{margin:0;font-size:22px}.brand p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.tabs{display:flex;gap:8px}.tab{background:transparent;border:1px solid #564d3e;color:var(--muted);padding:10px 16px;border-radius:10px}.tab.active{background:rgba(242,196,109,.14);color:var(--text);border-color:#f2c46d}
+main{padding:20px}.panel{display:none}.panel.active{display:block}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:rgba(35,32,26,.95);border:1px solid var(--line);border-radius:16px;padding:18px}h3{margin:0 0 14px}
+.row{display:flex;gap:10px;align-items:center}.row.wrap{flex-wrap:wrap;margin-top:10px}
+.primary,.secondary,.file{padding:10px 14px;border-radius:10px;border:1px solid transparent}.primary{background:var(--accent);color:#2a1f10;font-weight:700}.secondary,.file{background:#2d2921;border:1px solid #564d3e;display:inline-block}
+.area{width:100%;min-height:180px;padding:12px;border-radius:10px;border:1px solid #564d3e;background:#171511;resize:vertical;margin:10px 0}
+.inp,.stack input{padding:10px 12px;border-radius:10px;border:1px solid #564d3e;background:#171511;color:var(--text);width:100%}
+.stack{display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:13px;margin-bottom:10px}
+.list{display:flex;flex-direction:column;gap:8px}.item{padding:10px 12px;border:1px solid #4a4338;border-radius:10px;background:#1b1915}
+.hint{color:var(--muted);font-size:13px}.result{margin-top:10px;padding:14px;background:#171511;border:1px solid #4a4338;border-radius:10px;white-space:pre-wrap;overflow:auto;min-height:40px}
+@media (max-width:900px){.grid{grid-template-columns:1fr}}

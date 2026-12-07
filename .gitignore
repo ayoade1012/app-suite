@@ -1,0 +1,5 @@
+node_modules/
+dist/
+suite-desktop/dist/
+suite-desktop/src-tauri/target/
+.DS_Store

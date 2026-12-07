@@ -1,0 +1,1 @@
+{"name":"ConnectHub","short_name":"ConnectHub","description":"Contacts, templates, and share links.","start_url":"./index.html","display":"standalone","background_color":"#17131c","theme_color":"#1a1420","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}

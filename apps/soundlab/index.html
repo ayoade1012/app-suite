@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#111827" />
+  <title>SoundLab</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">♪</div>
+        <div>
+          <h1>SoundLab</h1>
+          <p>Audio tools, one place</p>
+        </div>
+      </div>
+      <nav class="nav" id="nav">
+        <button class="nav-btn active" data-tab="tone">Tone Generator</button>
+        <button class="nav-btn" data-tab="metronome">Metronome</button>
+        <button class="nav-btn" data-tab="sequencer">Drum Sequencer</button>
+        <button class="nav-btn" data-tab="recorder">Recorder</button>
+        <button class="nav-btn" data-tab="piano">Piano</button>
+      </nav>
+      <div class="side-note">
+        <strong>Offline-ready PWA.</strong>
+        <span>Works on desktop & mobile.</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h2 id="pageTitle">Tone Generator</h2>
+          <p id="pageSub">Create pure tones, sweeps, and test frequencies.</p>
+        </div>
+        <button id="installBtn" class="ghost hidden">Install app</button>
+      </header>
+
+      <section class="panel active" id="tab-tone">
+        <div class="grid two">
+          <div class="card">
+            <h3>Oscillator</h3>
+            <div class="field">
+              <label for="freq">Frequency <span id="freqVal" class="val">440 Hz</span></label>
+              <input id="freq" type="range" min="20" max="20000" value="440" />
+              <div class="row">
+                <input id="freqNum" type="number" min="20" max="20000" value="440" />
+                <select id="wave">
+                  <option value="sine">Sine</option>
+                  <option value="square">Square</option>
+                  <option value="sawtooth">Sawtooth</option>
+                  <option value="triangle">Triangle</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="gain">Volume <span id="gainVal" class="val">30%</span></label>
+              <input id="gain" type="range" min="0" max="100" value="30" />
+            </div>
+            <div class="row actions">
+              <button id="toneStart" class="primary">Play</button>
+              <button id="toneStop" class="secondary">Stop</button>
+            </div>
+            <p class="hint">Tip: use headphones at low volume. Square/saw waves are louder than sine.</p>
+          </div>
+          <div class="card">
+            <h3>Quick Presets</h3>
+            <div class="presets" id="presets">
+              <button data-f="174">174 Hz</button>
+              <button data-f="285">285 Hz</button>
+              <button data-f="396">396 Hz</button>
+              <button data-f="432">432 Hz</button>
+              <button data-f="440">440 Hz (A4)</button>
+              <button data-f="528">528 Hz</button>
+              <button data-f="639">639 Hz</button>
+              <button data-f="963">963 Hz</button>
+              <button data-f="1000">1 kHz</button>
+              <button data-f="5000">5 kHz</button>
+              <button data-f="10000">10 kHz</button>
+              <button data-f="15000">15 kHz</button>
+            </div>
+            <h3 style="margin-top:18px">Sweep</h3>
+            <div class="row">
+              <label class="stack">From (Hz)<input id="sweepFrom" type="number" value="200" min="20" max="20000"></label>
+              <label class="stack">To (Hz)<input id="sweepTo" type="number" value="2000" min="20" max="20000"></label>
+              <label class="stack">Seconds<input id="sweepDur" type="number" value="5" min="1" max="60"></label>
+            </div>
+            <div class="row actions">
+              <button id="sweepStart" class="primary">Start sweep</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="tab-metronome">
+        <div class="grid two">
+          <div class="card">
+            <h3>Tempo</h3>
+            <div class="bpm-display"><span id="bpmVal">120</span><small>BPM</small></div>
+            <input id="bpm" type="range" min="30" max="260" value="120" />
+            <div class="row actions">
+              <button id="bpmDown" class="secondary">-</button>
+              <button id="metroToggle" class="primary">Start</button>
+              <button id="bpmUp" class="secondary">+</button>
+            </div>
+            <div class="row">
+              <label class="stack">Beats per bar
+                <select id="beatsPerBar">
+                  <option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option>
+                </select>
+              </label>
+              <label class="stack">Accent
+                <select id="accentOn"><option value="1" selected>On</option><option value="0">Off</option></select>
+              </label>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Beat</h3>
+            <div class="dots" id="dots"></div>
+            <p class="hint">Visual beat indicator. First beat is accented.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="tab-sequencer">
+        <div class="card">
+          <div class="row between wrap">
+            <h3>16-Step Drum Sequencer</h3>
+            <div class="row">
+              <label class="stack">BPM<input id="seqBpm" type="number" min="60" max="200" value="100" style="width:90px"></label>
+              <button id="seqPlay" class="primary">Play</button>
+              <button id="seqClear" class="secondary">Clear</button>
+            </div>
+          </div>
+          <div class="seq-wrap">
+            <div class="seq-labels">
+              <div>Kick</div><div>Snare</div><div>Hi-hat</div><div>Clap</div>
+            </div>
+            <div class="seq-grid" id="seqGrid"></div>
+          </div>
+          <p class="hint">Tap cells to toggle steps. Inspired by drum-machine/beat-maker apps.</p>
+        </div>
+      </section>
+
+      <section class="panel" id="tab-recorder">
+        <div class="grid two">
+          <div class="card">
+            <h3>Microphone Recorder</h3>
+            <p class="hint">Record audio locally in your browser. Nothing is uploaded.</p>
+            <div class="row actions">
+              <button id="recStart" class="primary">Start recording</button>
+              <button id="recStop" class="secondary" disabled>Stop</button>
+            </div>
+            <div class="meter"><div class="meter-bar" id="meterBar"></div></div>
+            <p id="recStatus" class="hint">Status: idle</p>
+          </div>
+          <div class="card">
+            <h3>Recordings</h3>
+            <div id="recordings" class="recordings empty">No recordings yet.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="tab-piano">
+        <div class="card">
+          <div class="row between wrap">
+            <h3>Piano / Notes</h3>
+            <div class="row"><label class="stack">Wave<select id="pWave"><option value="sine">Sine</option><option value="triangle" selected>Triangle</option><option value="square">Square</option><option value="sawtooth">Saw</option></select></label>
+            <label class="stack">Octave<select id="pOct"><option>3</option><option selected>4</option><option>5</option></select></label></div>
+          </div>
+          <div id="piano" class="piano"></div>
+          <p class="hint">Play with mouse/touch or keyboard keys (A W S E D F T G Y H U J K). Inspired by music instrument/training apps.</p>
+          <div id="noteReadout" class="hint" style="margin-top:10px">Note: —</div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

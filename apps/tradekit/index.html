@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="theme-color" content="#101a14"/><title>TradeKit</title>
+<link rel="manifest" href="manifest.webmanifest"/><link rel="stylesheet" href="style.css"/></head><body>
+<div class="app">
+<header class="top"><div class="brand"><span class="logo">₿</span><div><h1>TradeKit</h1><p>Trading calculators & journal</p></div></div>
+<nav class="tabs"><button class="tab active" data-tab="calc">Calculators</button><button class="tab" data-tab="journal">Journal</button><button class="tab" data-tab="watch">Watchlist</button></nav></header>
+<main>
+<section id="tab-calc" class="panel active"><div class="grid">
+  <div class="card"><h3>Position Size</h3>
+    <label class="stack">Account balance<input id="acct" type="number" value="10000"></label>
+    <label class="stack">Risk %<input id="risk" type="number" value="1" step="0.1"></label>
+    <label class="stack">Entry price<input id="entry" type="number" value="1.1000" step="0.0001"></label>
+    <label class="stack">Stop loss<input id="stop" type="number" value="1.0950" step="0.0001"></label>
+    <div class="result" id="posOut"></div></div>
+  <div class="card"><h3>Risk / Reward</h3>
+    <label class="stack">Entry<input id="rrEntry" type="number" value="100"></label>
+    <label class="stack">Stop<input id="rrStop" type="number" value="95"></label>
+    <label class="stack">Target<input id="rrTarget" type="number" value="115"></label>
+    <div class="result" id="rrOut"></div></div>
+  <div class="card"><h3>PnL / Return</h3>
+    <label class="stack">Buy price<input id="pnlBuy" type="number" value="100"></label>
+    <label class="stack">Sell price<input id="pnlSell" type="number" value="110"></label>
+    <label class="stack">Quantity<input id="pnlQty" type="number" value="10"></label>
+    <label class="stack">Fees<input id="pnlFee" type="number" value="0"></label>
+    <div class="result" id="pnlOut"></div></div>
+</div><p class="hint" style="padding:0 20px">For planning/education only. Not financial advice.</p></section>
+<section id="tab-journal" class="panel"><div class="card"><div class="row between"><h3>Trade Journal</h3><button id="addTrade" class="primary">Add entry</button></div>
+  <div class="row wrap" style="margin:10px 0"><input id="jPair" class="inp" placeholder="Pair/Symbol"/><select id="jSide" class="inp"><option>Long</option><option>Short</option></select><input id="jEntry" class="inp" type="number" placeholder="Entry"/><input id="jExit" class="inp" type="number" placeholder="Exit"/><input id="jNotes" class="inp" placeholder="Notes" style="flex:2"/></div>
+  <div id="journalList" class="list"></div></div></section>
+<section id="tab-watch" class="panel"><div class="card"><div class="row between"><h3>Watchlist</h3><div class="row"><input id="wSym" class="inp" placeholder="Symbol (e.g. BTCUSD)"/><button id="addW" class="primary">Add</button></div></div>
+  <div id="watchList" class="list"></div><p class="hint">Local watchlist. Use your market data source of choice for live prices.</p></div></section>
+</main></div><script src="app.js"></script></body></html>

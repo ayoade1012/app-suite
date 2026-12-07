@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="theme-color" content="#101822"/><title>NetKit</title>
+<link rel="manifest" href="manifest.webmanifest"/><link rel="stylesheet" href="style.css"/></head><body>
+<div class="app"><header class="top"><div class="brand"><span class="logo">⌁</span><div><h1>NetKit</h1><p>Bookmarks & network tools</p></div></div>
+<nav class="tabs"><button class="tab active" data-tab="bookmarks">Bookmarks</button><button class="tab" data-tab="url">URL Tools</button><button class="tab" data-tab="info">Network Info</button></nav></header>
+<main>
+<section id="tab-bookmarks" class="panel active"><div class="card"><div class="row between"><h3>Bookmarks / Start Page</h3><div class="row wrap"><input id="bName" class="inp" placeholder="Name"/><input id="bUrl" class="inp" placeholder="https://..." style="min-width:240px"/><button id="addB" class="primary">Add</button></div></div><div id="bookmarks" class="list"></div></div></section>
+<section id="tab-url" class="panel"><div class="grid"><div class="card"><h3>Encode / Decode</h3><label class="stack">Input<textarea id="urlIn" class="area"></textarea></label><div class="row"><button id="enc" class="secondary">Encode</button><button id="dec" class="secondary">Decode</button><button id="parseUrl" class="secondary">Parse URL</button></div><pre id="urlOut" class="result"></pre></div>
+<div class="card"><h3>Fetch Tester</h3><p class="hint">Test an HTTP GET request (CORS-permitting endpoints only).</p><label class="stack">URL<input id="fUrl" class="inp" value="https://api.github.com"/></label><button id="runFetch" class="primary">Fetch</button><pre id="fetchOut" class="result" style="min-height:180px"></pre></div></div></section>
+<section id="tab-info" class="panel"><div class="card"><h3>Browser / Network Info</h3><pre id="netInfo" class="result" style="min-height:220px"></pre><button id="refreshInfo" class="secondary" style="margin-top:10px">Refresh</button><p class="hint">Local diagnostics only. No VPN/proxy changes are made by this web app.</p></div></section>
+</main></div><script src="app.js"></script></body></html>

@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="theme-color" content="#171a24"/><title>DocuHub</title>
+<link rel="manifest" href="manifest.webmanifest"/><link rel="stylesheet" href="style.css"/>
+</head><body>
+<div class="app">
+<header class="top"><div class="brand"><span class="logo">▤</span><div><h1>DocuHub</h1><p>Docs, notes & reference</p></div></div>
+<nav class="tabs"><button class="tab active" data-tab="editor">Editor</button><button class="tab" data-tab="library">Library</button><button class="tab" data-tab="reference">Reference</button></nav></header>
+<main>
+<section id="tab-editor" class="panel active">
+  <div class="workspace">
+    <div class="card">
+      <div class="row between"><h3>Document</h3><div class="row"><button id="newDoc" class="secondary">New</button><button id="saveDoc" class="primary">Save</button></div></div>
+      <input id="docTitle" class="title" placeholder="Document title"/>
+      <div class="editor-grid">
+        <div><label class="hint">Markdown / text</label><textarea id="docBody" placeholder="Write here..."></textarea></div>
+        <div><label class="hint">Preview</label><div id="preview" class="preview"></div></div>
+      </div>
+      <div class="row between"><span id="stats" class="hint">0 words · 0 chars</span><div class="row"><button id="exportTxt" class="secondary">Export .txt</button><button id="printDoc" class="secondary">Print / PDF</button></div></div>
+    </div>
+  </div>
+</section>
+<section id="tab-library" class="panel">
+  <div class="card"><div class="row between"><h3>Saved documents</h3><span class="hint">Stored locally</span></div><div id="docList" class="list"></div></div>
+</section>
+<section id="tab-reference" class="panel">
+  <div class="grid">
+    <div class="card"><h3>Quick Reference</h3>
+      <div id="refList" class="list"></div>
+      <div class="row" style="margin-top:10px"><input id="refKey" class="title" placeholder="Term"/><input id="refVal" class="title" placeholder="Note / definition"/></div>
+      <button id="addRef" class="primary" style="margin-top:10px">Add reference</button>
+    </div>
+    <div class="card"><h3>Reader (text file)</h3>
+      <label class="file secondary">Open .txt/.md<input id="readFile" type="file" accept=".txt,.md,.csv,.json,text/*" hidden></label>
+      <pre id="reader" class="preview" style="min-height:300px;white-space:pre-wrap"></pre>
+    </div>
+  </div>
+</section>
+</main></div>
+<script src="app.js"></script>
+</body></html>

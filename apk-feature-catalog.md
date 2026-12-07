@@ -1,0 +1,636 @@
+# APK Feature Catalog (laptop scan)
+
+- Total APK files scanned: **316**
+- Unique app/version entries: **285**
+- Categories: **9**
+
+> Note: "Features" are inferred from app name/package/manifest permissions and capabilities (not full decompiled behavior). Some APKs may be modded variants of the same app.
+
+## Category summary
+
+| Category | Apps (unique) |
+|---|---:|
+| Music/Audio Creation | 28 |
+| Creative/Photo/Video/Art | 5 |
+| Video/Streaming/Playback | 14 |
+| Productivity/Docs/Reference | 21 |
+| Finance/Trading/Crypto | 26 |
+| Sports/Football Games | 13 |
+| Communication/Social | 34 |
+| Browsers/VPN/Network | 33 |
+| Utilities/File/Sharing | 111 |
+
+## Music/Audio Creation (28)
+
+- **Audio Video Manager** (`com.inverseai.audio_video_manager` 0.1.4) — Video playback/streaming, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **AudioLab** (`com.hitrolab.audioeditor` 1.2.95) — Music production / instruments, Photo/image/animation editing, Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, internet, storage, mic, contacts
+- **Beat Machine** (`com.uminate.beatmachine` release build (18360)) — Drum machine / beat sequencing, Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage, mic
+- **Caustic** (`com.singlecellsoftware.caustic` 3.2.0) — Music production / instruments, Vocal training / ear training, Microphone/audio input, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage, mic
+- **Drum Machine** (`com.bti.dMachine` 1.8) — Drum machine / beat sequencing, Microphone/audio input, Network/internet access
+  - notable capabilities: internet, mic
+- **Drum Machine** (`com.bti.dMachine` 1.4) — Drum machine / beat sequencing, Microphone/audio input, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage, mic
+- **EGDR808** (`com.elliottgarage.egdr808free` 1.0.0) — Drum machine / beat sequencing, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **FL Studio Mobile** (`com.imageline.FLM` 4.2.4) — Music production / instruments, Photo/image/animation editing, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, internet, storage, mic
+- **Functional Ear Trainer** (`com.kaizen9.fet.android` 3.4.0) — Vocal training / ear training, Network/internet access, Background/foreground services
+  - notable capabilities: internet
+- **GuitarTuna** (`com.ovelin.guitartuna` 4.0.6) — Music production / instruments, Microphone/audio input, Network/internet access
+  - notable capabilities: internet, mic
+  - variants/files: 3
+- **Kaossilator** (`jp.co.korg.kaossilator.android` 1.0.5) — Music production / instruments, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+  - variants/files: 2
+- **Learn to Sing** (`com.alkalinelabs.learnsing` 1.0) — Vocal training / ear training, Network/internet access
+  - notable capabilities: internet
+- **Mastering** (`com.singlecellsoftware.mastering` 1.0.0) — Music production / instruments, Vocal training / ear training, Local file/storage access
+  - notable capabilities: storage
+  - variants/files: 2
+- **Melody Generator** (`melody.mg` 1.2) — Melody/music creation, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+  - variants/files: 3
+- **Music Player** (`media.audioplayer.musicplayer` 3.1.9) — Video playback/streaming, Local file/storage access, Network/internet access
+  - notable capabilities: bluetooth, internet, storage
+- **Music Theory Helper** (`com.okramuf.musikteori` v4.1) — Network/internet access, Background/foreground services
+  - notable capabilities: internet
+- **My Piano** (`com.bti.myPiano` 4.3) — Music production / instruments, Microphone/audio input, Network/internet access
+  - notable capabilities: internet, mic
+- **SF Drum Machine** (`net.volcanomobile.soundfont_drum_machine` 1.0.14) — Drum machine / beat sequencing, Music production / instruments, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, bluetooth, internet, storage
+- **SwiftScales - Vocal Trainer** (`com.swiftscales.music.vvt` 2.3.0) — Vocal training / ear training, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, internet, storage, mic
+- **Tone Generator** (`com.jm.android.frequencygenerator` 3.93) — Audio tone/frequency generation, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage, all-files
+- **Vocaly** (`com.vocalypro.vocaly` 1.0.124) — Vocal training / ear training, Camera capture, Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, camera, internet, storage, mic
+- **Voice Training - Learn To Sing** (`com.learntomaster.vtlts` Smoother Pitch Analyzer) — Vocal training / ear training, Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage, mic
+- **Voice Training Pro** (`com.learntomaster.vtp` Enhanced Song Riffs) — Microphone/audio input, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage, mic
+- **Voloco** (`com.jazarimusic.voloco` 7.7.1) — Camera capture, Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, camera, internet, storage, mic
+- **Vox Tools** (`com.voxvocalstudio.voxtools` 1.4.100) — Vocal training / ear training, Microphone/audio input, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage, mic
+- **Walk Band** (`com.gamestar.pianoperfect` 6.3.8) — Music production / instruments, Microphone/audio input, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage, mic
+- **Walk Band** (`com.gamestar.pianoperfect` 7.5.5) — Music production / instruments, Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage, mic
+- **WaveEditor** (`io.sbaud.wavstudio` 1.106) — Music production / instruments, Photo/image/animation editing, Microphone/audio input, Local file/storage access, Background/foreground services
+  - notable capabilities: bluetooth, storage, mic
+
+## Creative/Photo/Video/Art (5)
+
+- **Alight Motion** (`com.alightcreative.motion` 5.0.277) — Motion graphics/video animation editing, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **Krita** (`org.krita` 5.2.14) — Photo/image/animation editing, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+  - variants/files: 3
+- **Photoshop Express** (`com.adobe.psmobile` 6.0.590) — Photo/image/animation editing, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Rough​Animator** (`com.weirdhat.roughanimator` 3.11) — Photo/image/animation editing, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Textgram** (`mudgalapps.textpic` 1.04) — Photo/image/animation editing, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+
+## Video/Streaming/Playback (14)
+
+- **ElephTV** (`com.africa.elephtvplus` 1.1.2) — Video playback/streaming, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **ElephTV** (`com.africa.elephtvmob` 1.0.0) — Video playback/streaming, Camera capture, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, camera, internet, storage, all-files
+- **Mobdro** (`com.mobdro.android` 2.1.94 Freemium) — Video playback/streaming, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **MovieBox** (`com.community.moviebox` 2.0.68.0408.01) — Video playback/streaming, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, internet, storage
+- **MX Player Pro** (`com.mxtech.videoplayer.pro` 1.8.1) — Video playback/streaming, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Netflix by APKMODY** (`com.battlenet.showguide` 7.77.0) — Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, internet, storage
+- **Netflix SV2 Techbigs.com** (`com.vivatv.eu` 1.1.6v) — Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, internet, storage
+- **Tele Latino** (`com.global.latinomob` 4.11.2) — Camera capture, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, camera, internet, storage, all-files
+- **VidMate** (`com.nemo.vidmate` 4.2412) — Video playback/streaming, Local file/storage access, Network/internet access
+  - notable capabilities: bluetooth, internet, contacts, storage
+- **VLC** (`org.videolan.vlc` 3.5.0 Beta 3) — Video playback/streaming, Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, internet, storage, all-files, mic
+- **XPlayer** (`video.player.videoplayer` 2.2.3.1) — Video playback/streaming, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **XPlayer** (`video.player.videoplayer` 2.1.5.1) — Video playback/streaming, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **YouCine** (`com.world.youcinemobile` 1.14.1) — Video playback/streaming, Camera capture, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, camera, internet, storage, all-files
+- **YouCine** (`com.world.youcinetv` 1.13.8) — Video playback/streaming, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+
+## Productivity/Docs/Reference (21)
+
+- **Bible** (`com.sirma.mobile.bible.android` 8.2.4) — Reference / dictionary / reader, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, internet, contacts, storage
+  - variants/files: 2
+- **Bible** (`bible.and.strongs.concordance` 5.0.9) — Reference / dictionary / reader, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+  - variants/files: 2
+- **Constitution of Nigeria** (`com.constitutionofnigeria.book.AOUKACWFPUZKKNXBR` 9.0) — Reference / dictionary / reader, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Docs To Go** (`com.dataviz.docstogo` 4.003) — Document viewing/editing (office/PDF), Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **English Yoruba Dictionary** (`com.dictionary.yo` neutron) — Reference / dictionary / reader, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Holy Bible** (`com.tvrsoft.holybible` 4.1) — Reference / dictionary / reader, Network/internet access
+  - notable capabilities: internet
+- **Holy Bible** (`et.english.offline.bible` 3.7.3) — Reference / dictionary / reader, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **Image to PDF Converter** (`pdf.converter.imagetopdf.jpgtopdf.createpdf` 2.1) — Photo/image/animation editing, Document viewing/editing (office/PDF), Camera capture, Local file/storage access, Network/internet access
+  - notable capabilities: camera, internet, storage, all-files
+- **Medical** (`com.slovoed.noreg.merriam_webster.english_english_medical` 3.4.176.23376) — Reference / dictionary / reader, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Merriam-Webster Dictionary** (`com.merriamwebster` 4.2.0) — Reference / dictionary / reader, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Merriam-Webster Dictionary** (`com.merriamwebster` 5.1.0) — Reference / dictionary / reader, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **MultiVersionsBibleStatic** (`com.zs.multiversionsbiblestaticold` 1.0) — Reference / dictionary / reader
+- **Parallel Bible** (`com.zavariseapps.parallel_bible` 1.0) — Reference / dictionary / reader, Network/internet access
+  - notable capabilities: internet
+- **PocketBook** (`com.obreey.reader` 2.07.15219.release) — Document viewing/editing (office/PDF), Camera capture, Local file/storage access, Network/internet access
+  - notable capabilities: camera, internet, storage
+- **PocketBook** (`com.obreey.reader` 4.36.19033.release) — Document viewing/editing (office/PDF), Camera capture, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: camera, internet, storage
+- **PocketBook** (`com.obreey.reader` 5.35.259.release) — Document viewing/editing (office/PDF), Camera capture, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: camera, internet, storage, all-files
+- **Psiphon Handler** (`com.royalappdevelopers.NewKJVBible` 1.1) — Reference / dictionary / reader, VPN/proxy networking, Network/internet access
+  - notable capabilities: internet
+- **Stedman's Medical Dictionary** (`com.mobisystems.msdict.embedded.wireless.lippincott.stedmansmedicaldictionary.full` 4.3.103) — Reference / dictionary / reader, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Supreader** (`com.s2apps.reader` 3.2.30) — Document viewing/editing (office/PDF), Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+  - variants/files: 2
+- **WPS Office** (`cn.wps.moffice_eng` 12.3.1) — Document viewing/editing (office/PDF), Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, nfc, storage
+- **WPS Office Lite** (`cn.wps.moffice_i18n` 16.1) — Document viewing/editing (office/PDF), Camera capture, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: camera, internet, storage, all-files, nfc
+
+## Finance/Trading/Crypto (26)
+
+- **Atomic Wallet** (`io.atomicwallet` 0.87.1) — Wallet/payments/crypto, Camera capture, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: camera, internet, storage
+- **Binance** (`com.binance.dev` 1.34.1) — Trading/market charting & calculators, Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, storage
+- **Binance** (`com.binance.dev` 1.28.1) — Trading/market charting & calculators, Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, storage
+- **Binance** (`com.binance.dev` 2.40.2) — Trading/market charting & calculators, Camera capture, Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, camera, internet, nfc, storage, mic
+- **Binance** (`com.binance.dev` 1.16.2) — Trading/market charting & calculators, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, storage, mic
+- **Call Levels** (`com.calllevelsapp` 3.4.4) — Trading/market charting & calculators, Network/internet access
+  - notable capabilities: internet
+  - variants/files: 2
+- **CoinGecko** (`com.coingecko.coingeckoapp` 2.0.1) — Trading/market charting & calculators, Network/internet access, Background/foreground services
+  - notable capabilities: internet
+- **CoinGecko** (`com.coingecko.coingeckoapp` 2.3.1) — Trading/market charting & calculators, Network/internet access, Background/foreground services
+  - notable capabilities: internet
+- **Deriv** (`org.chromium.webapk.a55f44c21fdb03cee` 61) — Trading/market charting & calculators
+- **FBS** (`com.fbs.pa` 1.66.1) — Trading/market charting & calculators, Camera capture, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: camera, internet, storage
+- **Forex Trading Hours** (`com.aidevelopment.forextradinghours` 1.2.3) — Trading/market charting & calculators, Network/internet access
+  - notable capabilities: internet
+- **FX Calculators** (`com.tyrcord.apps.fxcalculators` 2.13.0) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+  - variants/files: 2
+- **Hotbit** (`io.hotbit.shouyi` 1.3.45) — Trading/market charting & calculators, Camera capture, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, storage
+- **MetaTrader 4** (`net.metaquotes.metatrader4` 400.1334) — Trading/market charting & calculators, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **MetaTrader 4** (`net.metaquotes.metatrader4` 400.1337) — Trading/market charting & calculators, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **MetaTrader 4** (`net.metaquotes.metatrader4` 400.1350) — Trading/market charting & calculators, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **MetaTrader 4** (`net.metaquotes.metatrader4` 400.1131) — Trading/market charting & calculators, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **MetaTrader 5** (`net.metaquotes.metatrader5` 500.2901) — Trading/market charting & calculators, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **MetaTrader 5** (`net.metaquotes.metatrader5` 500.3136) — Trading/market charting & calculators, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **OrderBlocks with BoS** (`net.a4africa.barpatternsearch` 4.1) — Trading/market charting & calculators, Network/internet access, Background/foreground services
+  - notable capabilities: internet
+- **Payoneer** (`com.payoneer.android` 5.9.0) — Wallet/payments/crypto, Camera capture, Local file/storage access, Network/internet access
+  - notable capabilities: camera, internet, storage
+- **Pivot Point Calculator** (`net.forexca.pivotpointcalculator` 1.2.1) — Trading/market charting & calculators
+  - variants/files: 2
+- **TokenPocket** (`vip.mytokenpocket` 1.2.5) — Wallet/payments/crypto, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, storage, mic
+- **TradingView** (`com.tradingview.tradingviewapp` 1.16.2.0.623) — Trading/market charting & calculators, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+  - variants/files: 2
+- **TradingView** (`com.tradingview.tradingviewapp` 1.0.1) — Trading/market charting & calculators, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Trust Wallet** (`com.wallet.crypto.trustapp` 4.10) — Wallet/payments/crypto, Camera capture, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: camera, internet, storage
+
+## Sports/Football Games (13)
+
+- **Dream League** (`com.firsttouchgames.dls3` 6.13) — Football/soccer management or gameplay, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Dream League Soccer** (`com.firsttouchgames.dlsa` 2.07) — Football/soccer management or gameplay, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, internet, storage
+- **FC Pro** (`com.undergroundcreative.footballchairmanpro` 1.3.0) — Football/soccer management or gameplay, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **FIFA 22** (`com.ea.game.fifa14_row` 1.3.6) — Football/soccer management or gameplay, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **FM22 Mobile** (`com.sega.soccer.manager` 13.2.0 (ARM)) — Football/soccer management or gameplay, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **FM23 Mobile** (`com.sega.soccer.eleven` 14.1.0 (All)) — Football/soccer management or gameplay, Camera capture, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: camera, internet, storage
+- **Football Chairman** (`com.undergroundcreative.footballchairmanfree` 1.9.3) — Football/soccer management or gameplay, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **FootLord** (`com.footlord_industries.footlord` 1.18.1 Beta) — Football/soccer management or gameplay, Network/internet access
+  - notable capabilities: internet
+  - variants/files: 2
+- **FootLord** (`com.footlord_industries.footlord` 1.16.19) — Football/soccer management or gameplay, Network/internet access
+  - notable capabilities: internet
+- **Live FOOTBALL Streaming HD** (`com.mrsports.live.footballtv` 1.16) — Football/soccer management or gameplay, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, internet, storage
+- **Live Football TV Euro** (`com.footballstream.tv.euro` 1.5.0.011) — Football/soccer management or gameplay, Network/internet access
+  - notable capabilities: internet
+- **SM20** (`com.soccermanagerltd.soccermanager2020` 1.1.13) — Football/soccer management or gameplay, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Soccer24** (`eu.livesport.Soccer24` 3.13.4) — Football/soccer management or gameplay, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+
+## Communication/Social (34)
+
+- **Discord** (`com.discord` 106.12 - Stable) — Social/communication, Camera capture, Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, camera, internet, contacts, storage, mic
+- **Facebook** (`com.facebook.katana` 319.0.0.39.120) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, nfc, contacts, storage, mic
+- **GBWhatsApp** (`com.gbwhatsapp` 2.21.8.17) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **GBWhatsApp** (`com.gbwhatsapp` 2.21.3.19) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **GBWhatsApp** (`com.gbwhatsapp` 2.22.2.73) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **GBWhatsApp** (`com.gbwhatsapp` 2.22.2.73) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **GBWhatsApp** (`com.gbwhatsapp` 2.22.21.78) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **GBWhatsApp** (`com.gbwhatsapp` 2.22.24.78) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **GBWhatsApp** (`com.gbwhatsapp` 2.23.3.77) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **GBWhatsApp** (`com.gbwhatsapp` 2.23.4.79) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **GBWhatsApp** (`com.gbwhatsapp` 2.23.23.78) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, storage, all-files, nfc, contacts, mic
+- **Instagram** (`com.instagram.android` 188.0.0.35.124) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, contacts, storage, mic
+- **Instagram Lite** (`com.instagram.lite` 251.0.0.4.119) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, contacts, storage, mic
+- **Lite** (`com.facebook.lite` 238.0.0.8.121) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, contacts, storage, mic
+- **Lite** (`com.facebook.lite` 251.0.0.4.119) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, contacts, storage, mic
+- **Lite** (`com.facebook.lite` 288.0.0.11.115) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, contacts, storage, mic
+- **Messenger** (`com.facebook.orca` 346.0.0.7.117) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **Messenger Lite** (`com.facebook.mlite` 127.0.0.2.117) — Social/communication, Camera capture, Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, camera, internet, contacts, storage, mic
+- **Plus** (`org.telegram.plus` 5.11.0.9) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage, mic
+- **Signal** (`org.thoughtcrime.securesms` 5.1.8) — Audio tone/frequency generation, Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage, mic
+- **Skype** (`com.skype.raider` 8.79.0.95) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage, mic
+- **Snapchat** (`com.snapchat.android` 11.76.1.34) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage, mic
+- **Telegram** (`org.telegram.messenger` 8.4.2) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage, mic
+- **Telegram** (`org.telegram.messenger` 8.5.1) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage, mic
+- **Twitter** (`com.twitter.android` 8.75.0-release.00) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, contacts, storage, mic
+- **Twitter** (`com.twitter.android` 9.24.1-release.0) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage, mic
+- **Twitter** (`com.twitter.android` 9.39.0-release.0) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage, mic
+- **Viber** (`com.viber.voip` 16.7.0.10) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage, mic
+- **WhatsApp** (`com.whatsapp` 2.21.3.19) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **WhatsApp** (`com.whatsapp` 2.21.24.22) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **WhatsApp** (`com.whatsapp` 2.22.10.73) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **WhatsApp** (`com.whatsapp` 2.22.3.77) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **Zoom** (`us.zoom.videomeetings` 5.10.4.5757) — Video playback/streaming, Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage, mic
+- **Zoom** (`us.zoom.videomeetings` 4.5.5699.1027) — Video playback/streaming, Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage, mic
+
+## Browsers/VPN/Network (33)
+
+- **Brave** (`com.brave.browser` 1.38.109) — Web browsing, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, storage, mic
+- **Chrome** (`com.android.chrome` 90.0.4430.91) — Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, nfc, storage, mic
+- **DuckDuckGo** (`com.duckduckgo.mobile.android` 5.77.2) — Web browsing, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, internet, storage
+- **Firefox** (`org.mozilla.firefox` 88.1.3) — Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, storage, mic
+- **HA Tunnel Plus** (`com.hatunnel.plus` 1.1.8) — VPN/proxy networking, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **Opera** (`com.opera.browser` 63.3.3216.58675) — Web browsing, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, bluetooth, camera, internet, nfc, storage, mic
+- **Opera Classic** (`com.opera.browser.classic` 12.1.9) — Web browsing, Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, nfc, storage
+- **Opera Mini** (`com.opera.mini.android` 7.6.3) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, nfc, storage
+  - variants/files: 2
+- **Opera Mini** (`com.opera.mini.native` 31.0.2254.122029) — Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, nfc, contacts, storage
+- **Opera Mini** (`com.opera.mini.native` 15.0.2125.101257) — Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, nfc, contacts, storage
+- **Opera Mini** (`com.opera.mini.native` 62.5.2254.61243) — Camera capture, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, nfc, contacts, storage
+- **Opera Mini** (`com.opera.mini.native` 46.0.2254.145391) — Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage
+- **Opera Mini** (`com.opera.mini.android` 7.6.4) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, nfc, storage
+- **Opera Mini** (`com.opera.mini.native` 27.0.2254.118423) — Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, nfc, contacts, storage
+- **Opera Mini** (`com.opera.mini.native` 37.3.2254.133321) — Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, nfc, contacts, storage
+- **Opera Mini** (`com.opera.mini.native` 17.0.2211.105178) — Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, nfc, contacts, storage
+- **Opera Mini** (`com.opera.mini.native` 22.0.2254.113472) — Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, nfc, contacts, storage
+- **Opera Mini beta** (`com.opera.mini.native.beta` 15.0.2125.100342) — Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, nfc, contacts, storage
+- **Opera Mini beta** (`com.opera.mini.native.beta` 63.0.2254.61370) — Camera capture, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, nfc, contacts, storage
+- **Opera Mini beta** (`com.opera.mini.native.beta` 50.0.2254.149180) — Camera capture, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage
+- **Phoenix** (`com.transsion.phoenix` 6.7.2.2881) — Camera capture, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, storage
+- **Pi Browser** (`pi.browser` 1.5.0) — Web browsing, Local file/storage access, Network/internet access
+  - notable capabilities: internet, contacts, storage
+  - variants/files: 2
+- **Psiphon Pro** (`com.psiphon3.subscription` 172) — VPN/proxy networking, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Psiphon Pro** (`com.psiphon3.subscription` 416) — VPN/proxy networking, Location/GPS, Network/internet access, Background/foreground services
+  - notable capabilities: location, internet, nfc
+- **Psiphon Pro Lite Handler** (`com.psiphonOdiseo` 91) — VPN/proxy networking, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+  - variants/files: 2
+- **Psiphon108HandlerUI** (`com.psiphon3` 108) — VPN/proxy networking, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Psiphon82HandlerUI** (`com.psiphon3` 82) — VPN/proxy networking, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Psiphon89HandlerUI** (`com.psiphon3` 89) — VPN/proxy networking, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **psiphonhandler8UI3** (`com.MyTechco.psiphonhandler8UI3` 1.1) — VPN/proxy networking, Network/internet access
+  - notable capabilities: internet
+- **Root Browser** (`com.jrummy.root.browserfree` 3.5.6.0) — Web browsing, Local file/storage access, Network/internet access
+  - notable capabilities: internet, nfc, storage
+- **Turbo VPN** (`free.vpn.unblock.proxy.turbovpn` 3.7.3) — VPN/proxy networking, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **Via** (`mark.via.gp` 6.8.0) — Web browsing, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, storage, mic
+- **Windscribe** (`com.windscribe.vpn` 2.4.2.516) — VPN/proxy networking, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, internet, storage
+
+## Utilities/File/Sharing (111)
+
+- **2048** (`com.scn.twok48` 1.3.4) — Network/internet access, Background/foreground services
+  - notable capabilities: internet
+- **2048** (`com.androbaby.game2048` 2.0) — Network/internet access
+  - notable capabilities: internet
+- **3D Bowling** (`com.threed.bowling` 2.7) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **3D Chess Game** (`com.atrilliongames.chessgame` 2.4.3.0) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **APKPure** (`com.apkpure.aegon` 3.17.32) — Camera capture, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: camera, internet, storage
+- **APKPure** (`com.apkpure.aegon` 3.20.5604) — Camera capture, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, storage, all-files
+- **APKPure** (`com.apkpure.aegon` 3.15.1) — Camera capture, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: camera, internet, storage
+- **AZ Screen Recorder** (`com.hecorat.screenrecorder.free` 5.4.9) — Audio recording, Camera capture, Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: camera, internet, storage, mic
+  - variants/files: 2
+- **Beatwave Pro** (`com.thsoft.beatwave` 1.5) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **BlackPlayer** (`com.musicplayer.blackplayerfree` 3.09) — Video playback/streaming, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, internet, storage
+- **BlackPlayer_3.10.apk** (`(unknown package)` ) — Video playback/streaming
+- **BrainWaves** (`net.luizmello.brainwaves` 5.5) — Network/internet access
+  - notable capabilities: internet
+- **Brick Game** (`com.perseusgames.brickgame` 18.0.0) — Network/internet access
+  - notable capabilities: internet
+- **CamScanner** (`com.intsig.camscanner` 4.0.1.20160728) — Document scanning / OCR, Camera capture, Local file/storage access, Network/internet access
+  - notable capabilities: camera, internet, storage
+- **CamScanner HD** (`com.intsig.camscannerhd` 3.2.0.20140327) — Document scanning / OCR, Camera capture, Local file/storage access, Network/internet access
+  - notable capabilities: camera, internet, storage
+- **Candy Crush Soda** (`com.king.candycrushsodasaga` 1.165.7) — Network/internet access
+  - notable capabilities: internet
+- **CASHFLOW - The Investing Game** (`air.com.tornscreen.cfgame01` 0.1.62) — Network/internet access
+  - notable capabilities: internet
+- **Caynax ABS II** (`com.caynax.abs.ii` 2.5.2) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Clickworker** (`com.clickworker.clickworkerapp` 1.4.7) — Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, storage, mic
+- **Contacts** (`com.google.android.contacts` 3.6.8.256022923) — Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, nfc, contacts, storage
+- **Deezer** (`deezer.android.app` 8.0.0.18) — Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, internet, storage
+- **Deezer** (`deezer.android.app`  7.0.9.1) — Melody/music creation, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, internet, storage
+- **Deezer** (`deezer.android.app` 7.0.0.96) — Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, internet, storage
+- **dFast** (`com.hypertorrent.android` 2.2.1) — Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage, all-files
+- **DMach** (`net.simno.dmach` 3.0) — Drum machine / beat sequencing, Background/foreground services
+- **Double Tap** (`com.vinance.lockdown` 1.4.0) — Network/internet access, Background/foreground services
+  - notable capabilities: internet
+- **Dragon** (`com.thiiird.drgn` 1.21) — Local file/storage access
+  - notable capabilities: storage
+- **Easy Voice Recorder Pro** (`com.digipom.easyvoicerecorder.pro` 2.4.2) — Audio recording, Microphone/audio input, Local file/storage access, Network/internet access
+  - notable capabilities: bluetooth, internet, storage, mic
+  - variants/files: 2
+- **EDDandEGA** (`com.adeleke.samad.eddandega` 3.5) — —
+- **EMDEX** (`com.itmedicus.emdex` 2.5.1) — Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **English** (`livio.pack.lang.en_US` 4.4.1) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+  - variants/files: 2
+- **English** (`livio.pack.lang.en_US` 6.1-bqn3) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **ES File Explorer** (`com.estrongs.android.pop` 4.2.3.1) — File management / transfer, Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, bluetooth, camera, internet, storage
+- **ES File Explorer Pro** (`com.estrongs.android.pop.pro` Pro 1.0) — File management / transfer, Local file/storage access, Network/internet access
+  - notable capabilities: bluetooth, internet, storage
+- **Fing** (`com.overlook.android.fing` 8.2.2) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **FoxFi** (`com.foxfi` 2.20) — Network/internet access
+  - notable capabilities: bluetooth, internet
+- **Gallery Go** (`com.google.android.apps.photosgo` 1.8.4.404382111 release) — Photo/image/animation editing, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, internet, storage
+- **GBInsta** (`com.gbinsta.android` 71.0.0.18.102) — Social/communication, Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, contacts, storage, mic
+  - variants/files: 4
+- **Gboard** (`com.google.android.inputmethod.latin` 8.9.14.285858165-release-armeabi-v7a) — Network/internet access, Background/foreground services
+  - notable capabilities: internet, contacts
+  - variants/files: 2
+- **Glo Cafe** (`net.one97.selfcare.globacom` 4.1.2) — Camera capture, Local file/storage access, Network/internet access
+  - notable capabilities: camera, internet, contacts, storage
+- **Google Play Games** (`com.google.android.play.games` 2022.01.32371 (420245246.420245246-000300)) — Network/internet access
+  - notable capabilities: internet
+- **Google Play services_22.09.20 (170306-434869283).apk** (`com.google.android.gms` 22.09.20 (170306-434869283)) — Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **Google Play Store** (`com.android.vending` 30.2.18-21 [0] [PR] 442071458) — Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, internet, nfc, contacts, storage
+- **Grammarly** (`com.grammarly.android.keyboard` 1.9.22.1) — Network/internet access, Background/foreground services
+  - notable capabilities: internet, contacts
+- **Grammarly** (`com.grammarly.android.keyboard` 1.9.24.1) — Network/internet access, Background/foreground services
+  - notable capabilities: internet, contacts
+- **GTBank** (`com.vanso.gtbankapp` 4.4.4) — Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, contacts, storage
+- **GTWorld** (`com.gtbank.gtworldv1` 1.9.19) — Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage
+- **GTWorld** (`com.gtbank.gtworldv1` 1.5.3) — Camera capture, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, camera, internet, contacts, storage
+- **HappyMod** (`com.happymod.apk` 3.2.5) — Camera capture, Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: camera, internet, storage, all-files, mic
+- **Hex Editor** (`tuba.tools` 3.1.30) — Photo/image/animation editing, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **HF Scientific Calculator** (`com.scientificCalculator` 5.5.2) — Network/internet access
+  - notable capabilities: internet
+- **HiPER Calc** (`cz.hipercalc` 4.0.4) — —
+- **Home Workout** (`homeworkout.homeworkouts.noequipment` 1.2.1) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **KickBalls** (`com.muji.kickballs` 1.0.18) — Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, internet, storage
+- **Leonardo.Ai** (`ai.leonardo.leonardo` 1.1.7) — AI image/content generation, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+  - variants/files: 2
+- **Liteapks** (`com.liteapks.androidapps` 1.0.9) — Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **Luckу_Pаtcher  ** (`ru.ppLfYxUo.GCmfQAstb` 10.2.9) — Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, internet, storage, all-files
+- **M-Air** (`com.midas.android.control.app.air` 1.0.3) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Mandala Maker** (`app.bhupesh.proartstudio` 12.0) — Mandala/symmetry drawing, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Mandala Maker 360** (`app.bhupesh.mandalamaker360` 27.0) — Mandala/symmetry drawing, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Medscape** (`com.medscape.android` 11.2.2) — Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, internet, storage
+- **Mixlr** (`com.mixlr.android` 6) — Microphone/audio input, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage, mic
+- **MixPad Free** (`com.nchsoftware.mixpad_free` 10.10) — Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage, mic
+- **Music Maker** (`com.tedrasoft.music.maker` 1.9) — Melody/music creation, Microphone/audio input, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage, mic
+- **Music Player** (`power.musicplayer.bass.booster` 1.7.6) — Video playback/streaming, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, internet, storage
+- **Musicana** (`com.musicplayer.musicana` 1.1.4) — Video playback/streaming, Microphone/audio input, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage, mic
+- **Musixmatch** (`com.musixmatch.android.lyrify` 7.2.1) — Microphone/audio input, Local file/storage access, Network/internet access
+  - notable capabilities: bluetooth, internet, storage, mic
+- **My Airtel** (`com.airtel.africa.selfcare` 1.1.0) — Camera capture, Location/GPS, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, contacts
+- **MyEarTraining** (`com.myrapps.eartraining` 3.8.0.9) — Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage, mic
+- **NIMC Personal ID** (`com.nimcmobile` 2.5.8) — Camera capture, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: camera, internet, storage
+- **One More Brick** (`com.riftergames.onemorebrick` 2.3.9) — Network/internet access, Background/foreground services
+  - notable capabilities: internet
+- **Parallel Space** (`com.lbe.parallel.intl` 1.0.3271) — Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, bluetooth, camera, internet, nfc, contacts, storage, mic
+- **Parrot** (`com.SearingMedia.Parrot` 3.8.6) — Audio recording, Microphone/audio input, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: bluetooth, internet, contacts, storage, mic
+  - variants/files: 2
+- **PdaNet+** (`com.pdanet` 5.23) — Location/GPS, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, internet
+- **Perfect Ear** (`com.evilduck.musiciankit` 3.9.38) — Microphone/audio input, Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage, mic
+- **Pi** (`com.blockchainvault` 1.30.3) — Network/internet access
+  - notable capabilities: internet, contacts
+  - variants/files: 3
+- **Pi Music Player** (`com.Project100Pi.themusicplayer` 3.1.2.1) — Video playback/streaming, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **Pi Music Player** (`com.Project100Pi.themusicplayer` 3.1.4.5_release_4) — Video playback/streaming, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **QPython 3L** (`org.qpython.qpy3` 3.0.0) — Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, nfc, storage, mic
+- **Racing Fever: Moto** (`mobi.gameguru.racingfevermoto` 1.4.7) — Network/internet access
+  - notable capabilities: internet
+- **Reverse** (`com.mobile.bizo.reverse` 1.3.9) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **RT News** (`com.rt.mobile.english` 3.5.61) — Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **RunRace 3D** (`com.mgc.runnergame` 1.3.2) — Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, internet, storage
+- **SAI** (`com.aefyr.sai` 4.5) — Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **Savefrom Helper** (`com.example.savefromNew` 2.3.7) — Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage, all-files
+- **Smart Launcher** (`ginlemon.flowerfree` 5.5 build 048) — Home screen launcher, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, internet, contacts, storage
+- **Smart Launcher** (`ginlemon.flowerfree` 6 build 041) — Home screen launcher, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, internet, contacts, storage
+- **Smart Launcher** (`ginlemon.flowerfree` 5.4 build 012) — Home screen launcher, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, internet, contacts, storage
+- **Smart Launcher** (`ginlemon.flowerfree` 5.4 build 029) — Home screen launcher, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, internet, contacts, storage
+- **Solitaire** (`com.lemongame.klondike.solitaire` 4.1.1) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Star Music Player** (`com.music.star.player` 2.2.0) — Video playback/streaming, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **Status, Sticker Saver** (`com.lazygeniouz.saveit` 12.8.0) — Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **Stinu** (`com.blacktowerinvestments.stinu` 1.2) — Network/internet access
+  - notable capabilities: internet
+- **TempMail Pro** (`com.tempmailpro` 1.00) — Network/internet access
+  - notable capabilities: internet
+- **TMAnatomy** (`com.atomengineapps.teachmeanatomy` 5.19) — Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **Truecaller** (`com.truecaller` 10.25.6) — Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, contacts, storage, mic
+- **Truecaller** (`com.truecaller` 11.68.7) — Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage, mic
+- **Videoder Video Downloader** (`com.rahul.videoderbeta` 14.2) — Video playback/streaming, Location/GPS, Local file/storage access, Network/internet access
+  - notable capabilities: location, internet, storage
+- **Water Color Sort** (`com.vnstartllc.sort.water` 1.1.6) — Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: internet, storage
+- **Wemoji** (`com.picmax.wemoji` 1.2.3) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **Wipeout** (`com.activision.wipeout` 1.2) — Local file/storage access, Network/internet access
+  - notable capabilities: internet, storage
+- **WO Mic** (`com.wo.voice2` 4.6.8) — Audio recording, Microphone/audio input, Location/GPS, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, internet, mic
+  - variants/files: 2
+- **X8 Sandbox** (`com.x8zs.sandbox` 0.7.6.4.03-64cn) — Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, storage, mic
+- **X8 Sandbox** (`com.x8zs.sandbox` 0.7.6.4.04-64cn) — Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, storage, all-files, mic
+- **X8 Sandbox** (`com.x8zs.sandbox` 0.7.6.2.09-64gp) — Camera capture, Microphone/audio input, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, camera, internet, storage, mic
+- **Xender** (`cn.xender` 8.0.1.Prime) — File management / transfer, Camera capture, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage
+- **Xender** (`cn.xender` 5.7.8.Prime) — File management / transfer, Camera capture, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage
+- **Xender** (`cn.xender` 12.6.1.Prime) — File management / transfer, Camera capture, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, storage, all-files, contacts
+- **Xender** (`cn.xender` 12.0.1.Prime) — File management / transfer, Camera capture, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, storage, all-files, contacts
+- **Xender** (`cn.xender` 13.2.4.Go) — File management / transfer, Camera capture, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, storage, all-files
+- **Xender** (`cn.xender` 5.0.1.Prime) — File management / transfer, Camera capture, Location/GPS, Local file/storage access, Network/internet access, Background/foreground services
+  - notable capabilities: location, bluetooth, camera, internet, contacts, storage

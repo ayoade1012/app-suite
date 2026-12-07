@@ -1,0 +1,14 @@
+{
+  "name": "apk-feature-suite",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 1420 --directory ../apps",
+    "build": "rm -rf dist && cp -r ../apps dist",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}

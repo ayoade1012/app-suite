@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="theme-color" content="#1a1420"/><title>ConnectHub</title>
+<link rel="manifest" href="manifest.webmanifest"/><link rel="stylesheet" href="style.css"/></head><body>
+<div class="app"><header class="top"><div class="brand"><span class="logo">✉</span><div><h1>ConnectHub</h1><p>Contacts, templates & sharing</p></div></div>
+<nav class="tabs"><button class="tab active" data-tab="contacts">Contacts</button><button class="tab" data-tab="compose">Compose</button><button class="tab" data-tab="links">Links</button></nav></header>
+<main>
+<section id="tab-contacts" class="panel active"><div class="card"><div class="row between"><h3>Contacts</h3><div class="row wrap"><input id="cName" class="inp" placeholder="Name"/><input id="cHandle" class="inp" placeholder="Phone / email / handle"/><button id="addC" class="primary">Add</button></div></div><div id="contacts" class="list"></div></div></section>
+<section id="tab-compose" class="panel"><div class="grid"><div class="card"><h3>Message Templates</h3><label class="stack">Template<select id="tpl"><option value="Hey {name}, just checking in.">Check-in</option><option value="Hi {name}, here is the link: {link}">Share link</option><option value="Reminder for {name}: {message}">Reminder</option><option value="Meeting invite: {message} at {link}">Meeting invite</option></select></label>
+<label class="stack">Name<input id="tName" class="inp" value="friend"/></label><label class="stack">Link<input id="tLink" class="inp" placeholder="https://..."/></label><label class="stack">Message<input id="tMsg" class="inp" placeholder="Custom message"/></label>
+<textarea id="outMsg" class="area"></textarea><div class="row"><button id="copyMsg" class="primary">Copy</button><button id="shareMsg" class="secondary">Share</button></div></div>
+<div class="card"><h3>Quick Share</h3><p class="hint">Generate a shareable text block or mailto link.</p>
+<label class="stack">Subject<input id="sSub" class="inp" placeholder="Subject"/></label><label class="stack">Body<textarea id="sBody" class="area" style="min-height:120px"></textarea></label>
+<div class="row"><button id="makeMail" class="primary">Open mailto</button><button id="copyBody" class="secondary">Copy body</button></div></div></div></section>
+<section id="tab-links" class="panel"><div class="card"><div class="row between"><h3>Meeting / Important Links</h3><div class="row"><input id="lName" class="inp" placeholder="Label"/><input id="lUrl" class="inp" placeholder="https://..." style="min-width:240px"/><button id="addL" class="primary">Add</button></div></div><div id="links" class="list"></div></div></section>
+</main></div><script src="app.js"></script></body></html>

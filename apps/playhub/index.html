@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="theme-color" content="#140f10"/><title>PlayHub</title>
+<link rel="manifest" href="manifest.webmanifest"/><link rel="stylesheet" href="style.css"/>
+</head><body>
+<div class="app">
+  <header class="top"><div class="brand"><span class="logo">▶</span><div><h1>PlayHub</h1><p>Local video & audio player</p></div></div>
+  <label class="file primary">Open media<input id="fileInput" type="file" accept="video/*,audio/*" multiple hidden></label></header>
+  <main class="layout">
+    <section class="player card">
+      <video id="player" controls playsinline></video>
+      <audio id="audio" controls style="display:none;width:100%"></audio>
+      <div class="controls row wrap">
+        <button id="pip" class="secondary">Picture-in-Picture</button>
+        <button id="shot" class="secondary">Snapshot</button>
+        <button id="setA" class="secondary">Set A</button>
+        <button id="setB" class="secondary">Set B</button>
+        <button id="clearAB" class="secondary">Clear A-B</button>
+        <label class="stack">Speed<select id="speed"><option>0.5</option><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option><option>2</option></select></label>
+        <label class="stack">Loop<select id="loop"><option value="0" selected>Off</option><option value="1">On</option></select></label>
+        <label class="file secondary">Load subtitles (.vtt)<input id="subInput" type="file" accept=".vtt,text/vtt" hidden></label>
+      </div>
+      <p id="now" class="hint">No media loaded.</p>
+      <canvas id="viz" height="80" style="width:100%;margin-top:10px;border-radius:8px;background:#120c10"></canvas>
+      <p id="abInfo" class="hint">A-B loop: off</p>
+    </section>
+    <section class="card playlist">
+      <div class="row between"><h3>Playlist</h3><button id="clear" class="secondary">Clear</button></div>
+      <div id="list" class="list empty">Open video/audio files to build a playlist.</div>
+    </section>
+  </main>
+</div>
+<script src="app.js"></script>
+</body></html>

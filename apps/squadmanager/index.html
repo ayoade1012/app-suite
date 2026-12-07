@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="theme-color" content="#102114"/><title>SquadManager</title>
+<link rel="manifest" href="manifest.webmanifest"/><link rel="stylesheet" href="style.css"/></head><body>
+<div class="app"><header class="top"><div class="brand"><span class="logo">⚽</span><div><h1>SquadManager</h1><p>Teams, formations & match tracker</p></div></div>
+<nav class="tabs"><button class="tab active" data-tab="squad">Squad</button><button class="tab" data-tab="formation">Formation</button><button class="tab" data-tab="matches">Matches</button></nav></header>
+<main>
+<section id="tab-squad" class="panel active"><div class="card"><div class="row between"><h3>Squad</h3><div class="row"><input id="pName" class="inp" placeholder="Player name"/><select id="pPos" class="inp"><option>GK</option><option>DEF</option><option>MID</option><option>FWD</option></select><input id="pNum" class="inp" type="number" placeholder="#" style="width:80px"/><button id="addP" class="primary">Add</button></div></div>
+<div id="squadList" class="list"></div></div></section>
+<section id="tab-formation" class="panel"><div class="workspace"><div class="card"><h3>Formation</h3>
+<label class="stack">Preset<select id="formPreset"><option>4-4-2</option><option>4-3-3</option><option>3-5-2</option><option>5-3-2</option><option>4-2-3-1</option></select></label>
+<p class="hint">Click a spot to assign a player from your squad.</p><div id="assignList" class="list"></div></div>
+<div class="card pitch-wrap"><div id="pitch" class="pitch"></div></div></div></section>
+<section id="tab-matches" class="panel"><div class="card"><div class="row between"><h3>Match Tracker</h3><button id="addM" class="primary">Add match</button></div>
+<div class="row wrap" style="margin:10px 0"><input id="mOpp" class="inp" placeholder="Opponent"/><input id="mFor" class="inp" type="number" placeholder="Goals for" style="width:110px"/><input id="mAgainst" class="inp" type="number" placeholder="Goals against" style="width:130px"/><input id="mDate" class="inp" type="date"/></div>
+<div id="matchList" class="list"></div><div id="stats" class="result" style="margin-top:14px"></div></div></section>
+</main></div><script src="app.js"></script></body></html>

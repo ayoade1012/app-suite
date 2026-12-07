@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="theme-color" content="#1a1712"/><title>UtilityHub</title>
+<link rel="manifest" href="manifest.webmanifest"/><link rel="stylesheet" href="style.css"/></head><body>
+<div class="app"><header class="top"><div class="brand"><span class="logo">⚙</span><div><h1>UtilityHub</h1><p>Files, text tools & converters</p></div></div>
+<nav class="tabs"><button class="tab active" data-tab="files">Files</button><button class="tab" data-tab="text">Text Tools</button><button class="tab" data-tab="convert">Convert</button></nav></header>
+<main>
+<section id="tab-files" class="panel active"><div class="grid"><div class="card"><h3>File Inspector</h3><label class="file primary">Choose files<input id="filePick" type="file" multiple hidden></label><div id="fileList" class="list" style="margin-top:12px"></div></div>
+<div class="card"><h3>Images to PDF / Print</h3><label class="file secondary">Add images<input id="imgPick" type="file" accept="image/*" multiple hidden></label><button id="imgPrint" class="primary" style="margin-left:8px">Print / Save PDF</button><div id="imgList" class="list" style="margin-top:12px"></div></div></div></section>
+<section id="tab-text" class="panel"><div class="card"><h3>Text Transformer</h3><textarea id="txtIn" class="area" placeholder="Paste or type text..."></textarea>
+<div class="row wrap"><button class="secondary" data-act="upper">UPPERCASE</button><button class="secondary" data-act="lower">lowercase</button><button class="secondary" data-act="title">Title Case</button><button class="secondary" data-act="trim">Trim lines</button><button class="secondary" data-act="dedupe">Dedupe lines</button><button class="secondary" data-act="sort">Sort lines</button><button class="secondary" data-act="reverse">Reverse</button><button class="secondary" data-act="count">Count</button></div>
+<pre id="txtOut" class="result"></pre></div></section>
+<section id="tab-convert" class="panel"><div class="grid"><div class="card"><h3>Base64 / JSON / Hash</h3><textarea id="cIn" class="area" placeholder="Input..."></textarea>
+<div class="row wrap"><button class="secondary" id="b64e">Base64 encode</button><button class="secondary" id="b64d">Base64 decode</button><button class="secondary" id="jsonf">Format JSON</button><button class="secondary" id="hash">SHA-256 hash</button></div><pre id="cOut" class="result"></pre></div>
+<div class="card"><h3>Color / Quick Utils</h3><label class="stack">Color picker<input id="color" type="color" value="#6ec1ff" style="height:48px"></label><div class="result" id="colorOut"></div>
+<h3 style="margin-top:18px">Timestamp</h3><div class="row"><input id="tsIn" class="inp" placeholder="Unix ms or ISO date"/><button id="tsConv" class="secondary">Convert</button></div><pre id="tsOut" class="result"></pre></div></div></section>
+</main></div><script src="app.js"></script></body></html>
