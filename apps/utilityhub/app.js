@@ -30,6 +30,7 @@
   function showColor(){ const v=$('color').value; const r=parseInt(v.slice(1,3),16), g=parseInt(v.slice(3,5),16), b=parseInt(v.slice(5,7),16); $('colorOut').textContent=`HEX: ${v}\nRGB: rgb(${r}, ${g}, ${b})`; $('colorOut').style.borderLeft=`8px solid ${v}`; }
   $('color').addEventListener('input', showColor); showColor();
   $('tsConv').addEventListener('click', ()=>{ const v=$('tsIn').value.trim(); if(!v) return; let d; if(/^\d+$/.test(v)) d=new Date(Number(v)); else d=new Date(v); if(isNaN(d.getTime())){ $('tsOut').textContent='Invalid date.'; return;} $('tsOut').textContent=`ISO: ${d.toISOString()}\nLocal: ${d.toString()}\nUnix ms: ${d.getTime()}`; });
+  $('pwGen').addEventListener('click', ()=>{ const n=Math.max(6,Math.min(64,Number($('pwLen').value)||16)); const chars='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%^&*()-_=+'; let out=''; const a=new Uint32Array(n); crypto.getRandomValues(a); for(let i=0;i<n;i++) out+=chars[a[i]%chars.length]; $('pwOut').textContent=out; });
 
   if('serviceWorker' in navigator) window.addEventListener('load', ()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 })();

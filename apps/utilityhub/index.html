@@ -12,5 +12,6 @@
 <section id="tab-convert" class="panel"><div class="grid"><div class="card"><h3>Base64 / JSON / Hash</h3><textarea id="cIn" class="area" placeholder="Input..."></textarea>
 <div class="row wrap"><button class="secondary" id="b64e">Base64 encode</button><button class="secondary" id="b64d">Base64 decode</button><button class="secondary" id="jsonf">Format JSON</button><button class="secondary" id="hash">SHA-256 hash</button></div><pre id="cOut" class="result"></pre></div>
 <div class="card"><h3>Color / Quick Utils</h3><label class="stack">Color picker<input id="color" type="color" value="#6ec1ff" style="height:48px"></label><div class="result" id="colorOut"></div>
-<h3 style="margin-top:18px">Timestamp</h3><div class="row"><input id="tsIn" class="inp" placeholder="Unix ms or ISO date"/><button id="tsConv" class="secondary">Convert</button></div><pre id="tsOut" class="result"></pre></div></div></section>
+<h3 style="margin-top:18px">Timestamp</h3><div class="row"><input id="tsIn" class="inp" placeholder="Unix ms or ISO date"/><button id="tsConv" class="secondary">Convert</button></div><pre id="tsOut" class="result"></pre>
+<h3 style="margin-top:18px">Password Generator</h3><div class="row"><label class="stack">Length<input id="pwLen" type="number" value="16" min="6" max="64"></label><button id="pwGen" class="secondary">Generate</button></div><pre id="pwOut" class="result"></pre></div></div></section>
 </main></div><script src="app.js"></script></body></html>

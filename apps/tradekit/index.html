@@ -23,6 +23,12 @@
     <label class="stack">Quantity<input id="pnlQty" type="number" value="10"></label>
     <label class="stack">Fees<input id="pnlFee" type="number" value="0"></label>
     <div class="result" id="pnlOut"></div></div>
+  <div class="card"><h3>Compound Interest</h3>
+    <label class="stack">Principal<input id="ciP" type="number" value="1000"></label>
+    <label class="stack">Monthly contribution<input id="ciM" type="number" value="100"></label>
+    <label class="stack">Annual rate %<input id="ciR" type="number" value="8" step="0.1"></label>
+    <label class="stack">Years<input id="ciY" type="number" value="10"></label>
+    <div class="result" id="ciOut"></div></div>
 </div><p class="hint" style="padding:0 20px">For planning/education only. Not financial advice.</p></section>
 <section id="tab-journal" class="panel"><div class="card"><div class="row between"><h3>Trade Journal</h3><button id="addTrade" class="primary">Add entry</button></div>
   <div class="row wrap" style="margin:10px 0"><input id="jPair" class="inp" placeholder="Pair/Symbol"/><select id="jSide" class="inp"><option>Long</option><option>Short</option></select><input id="jEntry" class="inp" type="number" placeholder="Entry"/><input id="jExit" class="inp" type="number" placeholder="Exit"/><input id="jNotes" class="inp" placeholder="Notes" style="flex:2"/></div>

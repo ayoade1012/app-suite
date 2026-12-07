@@ -8,6 +8,8 @@
   ['rrEntry','rrStop','rrTarget'].forEach(id=>$(id).addEventListener('input',rr)); rr();
   function pnl(){ const buy=n('pnlBuy'),sell=n('pnlSell'),qty=n('pnlQty'),fee=n('pnlFee'); const gross=(sell-buy)*qty; const net=gross-fee; const pct=buy?((sell-buy)/buy*100):0; $('pnlOut').innerHTML=`Gross PnL: <strong class="${gross>=0?'good':'bad'}">${gross.toFixed(2)}</strong><br>Net PnL: <strong class="${net>=0?'good':'bad'}">${net.toFixed(2)}</strong><br>Return: <strong class="${pct>=0?'good':'bad'}">${pct.toFixed(2)}%</strong>`; }
   ['pnlBuy','pnlSell','pnlQty','pnlFee'].forEach(id=>$(id).addEventListener('input',pnl)); pnl();
+  function ci(){ const P=n('ciP'), M=n('ciM'), r=n('ciR')/100/12, y=n('ciY'); const months=Math.round(y*12); let bal=P; for(let i=0;i<months;i++){ bal = bal*(1+r)+M; } const contrib=P+M*months; const interest=bal-contrib; $('ciOut').innerHTML=`Final balance: <strong>${bal.toFixed(2)}</strong><br>Contributions: <strong>${contrib.toFixed(2)}</strong><br>Interest: <strong class="good">${interest.toFixed(2)}</strong>`; }
+  ['ciP','ciM','ciR','ciY'].forEach(id=>$(id).addEventListener('input',ci)); ci();
 
   const JKEY='tradekit.journal.v1'; let journal=JSON.parse(localStorage.getItem(JKEY)||'[]');
   function saveJ(){ localStorage.setItem(JKEY,JSON.stringify(journal)); }
