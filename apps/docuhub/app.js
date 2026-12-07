@@ -42,6 +42,7 @@
   $('addRef').addEventListener('click', ()=>{ const k=$('refKey').value.trim(), v=$('refVal').value.trim(); if(!k||!v) return; refs.unshift({k,v}); saveRefs(); renderRefs(); $('refKey').value=''; $('refVal').value=''; });
   renderRefs();
   $('readFile').addEventListener('change', async e=>{ const f=e.target.files[0]; if(!f) return; $('reader').textContent = await f.text(); e.target.value=''; });
+  $('pdfFile').addEventListener('change', e=>{ const f=e.target.files[0]; if(!f) return; const url=URL.createObjectURL(f); $('pdfFrame').src=url; e.target.value=''; });
   renderPreview(); renderList();
   if('serviceWorker' in navigator) window.addEventListener('load', ()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 })();

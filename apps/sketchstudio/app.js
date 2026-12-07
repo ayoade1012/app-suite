@@ -124,6 +124,46 @@
     const a=document.createElement('a'); a.download='edited-photo.png'; a.href=out.toDataURL('image/png'); a.click();
   });
 
+  // ---------- Flipbook ----------
+  const ac=$('anim'); const ax=ac.getContext('2d');
+  let frames=[ax.createImageData(ac.width,ac.height)];
+  let frameIndex=0, aDrawing=false, aLast=null, aPlaying=false, aTimer=null;
+  function blankFrame(){ return new ImageData(ac.width,ac.height); }
+  function showFrame(){
+    ax.putImageData(frames[frameIndex],0,0);
+    if($('onion').checked && frameIndex>0){
+      ax.save(); ax.globalAlpha=0.2; ax.putImageData(frames[frameIndex-1],0,0); ax.restore();
+      // redraw current on top
+      const cur=frames[frameIndex]; ax.putImageData(cur,0,0);
+      ax.save(); ax.globalAlpha=0.18; const prev=frames[frameIndex-1];
+      // draw prev as overlay by putting pixels - simpler: draw prev to temp canvas
+      const tmp=document.createElement('canvas'); tmp.width=ac.width; tmp.height=ac.height; tmp.getContext('2d').putImageData(prev,0,0);
+      ax.drawImage(tmp,0,0); ax.globalAlpha=1; ax.drawImage(makeCanvasFromImageData(cur),0,0); ax.restore();
+    }
+    $('frameInfo').textContent=`Frame ${frameIndex+1} / ${frames.length}`;
+  }
+  function makeCanvasFromImageData(img){ const t=document.createElement('canvas'); t.width=img.width; t.height=img.height; t.getContext('2d').putImageData(img,0,0); return t; }
+  function saveFrame(){ frames[frameIndex]=ax.getImageData(0,0,ac.width,ac.height); }
+  function renderAnim(){ ax.putImageData(frames[frameIndex],0,0); if($('onion').checked && frameIndex>0){ ax.save(); ax.globalAlpha=0.2; const tmp=makeCanvasFromImageData(frames[frameIndex-1]); ax.drawImage(tmp,0,0); ax.restore(); } $('frameInfo').textContent=`Frame ${frameIndex+1} / ${frames.length}`; }
+  function getApos(e){ const r=ac.getBoundingClientRect(); const p=e.touches?e.touches[0]:e; return {x:(p.clientX-r.left)*ac.width/r.width, y:(p.clientY-r.top)*ac.height/r.height}; }
+  ac.addEventListener('pointerdown', e=>{ if(aPlaying) return; aDrawing=true; aLast=getApos(e); ac.setPointerCapture(e.pointerId); });
+  ac.addEventListener('pointermove', e=>{ if(!aDrawing) return; const p=getApos(e); ax.strokeStyle=$('aColor').value; ax.lineWidth=Number($('aSize').value); ax.lineCap='round'; ax.lineJoin='round'; ax.beginPath(); ax.moveTo(aLast.x,aLast.y); ax.lineTo(p.x,p.y); ax.stroke(); aLast=p; });
+  function endA(){ if(aDrawing){ aDrawing=false; saveFrame(); } }
+  ac.addEventListener('pointerup', endA); ac.addEventListener('pointerleave', endA);
+  $('aSize').addEventListener('input', e=>$('aSizeVal').textContent=e.target.value);
+  $('aPrev').addEventListener('click', ()=>{ if(frameIndex>0){ saveFrame(); frameIndex--; renderAnim(); } });
+  $('aNext').addEventListener('click', ()=>{ if(frameIndex<frames.length-1){ saveFrame(); frameIndex++; renderAnim(); } });
+  $('aAdd').addEventListener('click', ()=>{ saveFrame(); frames.splice(frameIndex+1,0,blankFrame()); frameIndex++; renderAnim(); });
+  $('aDup').addEventListener('click', ()=>{ saveFrame(); const copy=new ImageData(new Uint8ClampedArray(frames[frameIndex].data),ac.width,ac.height); frames.splice(frameIndex+1,0,copy); frameIndex++; renderAnim(); });
+  $('aDel').addEventListener('click', ()=>{ if(frames.length<=1) return; frames.splice(frameIndex,1); frameIndex=Math.max(0,frameIndex-1); renderAnim(); });
+  $('aClearFrame').addEventListener('click', ()=>{ frames[frameIndex]=blankFrame(); renderAnim(); });
+  $('aPlay').addEventListener('click', ()=>{
+    if(aPlaying){ clearInterval(aTimer); aTimer=null; aPlaying=false; $('aPlay').textContent='Play'; renderAnim(); return; }
+    saveFrame(); aPlaying=true; $('aPlay').textContent='Stop';
+    let i=0; aTimer=setInterval(()=>{ ax.putImageData(frames[i],0,0); $('frameInfo').textContent=`Frame ${i+1} / ${frames.length}`; i=(i+1)%frames.length; }, 1000/Math.max(1,Number($('fps').value)));
+  });
+  renderAnim();
+
   // PWA
   if('serviceWorker' in navigator) window.addEventListener('load', ()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
   let deferred=null; window.addEventListener('beforeinstallprompt', e=>{e.preventDefault(); deferred=e; $('installBtn').classList.remove('hidden');});

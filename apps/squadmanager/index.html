@@ -5,6 +5,7 @@
 <nav class="tabs"><button class="tab active" data-tab="squad">Squad</button><button class="tab" data-tab="formation">Formation</button><button class="tab" data-tab="matches">Matches</button></nav></header>
 <main>
 <section id="tab-squad" class="panel active"><div class="card"><div class="row between"><h3>Squad</h3><div class="row"><input id="pName" class="inp" placeholder="Player name"/><select id="pPos" class="inp"><option>GK</option><option>DEF</option><option>MID</option><option>FWD</option></select><input id="pNum" class="inp" type="number" placeholder="#" style="width:80px"/><button id="addP" class="primary">Add</button></div></div>
+<div class="row" style="margin-top:10px"><button id="randTeam" class="secondary">Random starting XI</button><span id="randOut" class="hint"></span></div>
 <div id="squadList" class="list"></div></div></section>
 <section id="tab-formation" class="panel"><div class="workspace"><div class="card"><h3>Formation</h3>
 <label class="stack">Preset<select id="formPreset"><option>4-4-2</option><option>4-3-3</option><option>3-5-2</option><option>5-3-2</option><option>4-2-3-1</option></select></label>

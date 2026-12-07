@@ -15,6 +15,7 @@
       <nav class="tabs">
         <button class="tab active" data-tab="mandala">Mandala Draw</button>
         <button class="tab" data-tab="photo">Photo Editor</button>
+        <button class="tab" data-tab="animate">Flipbook</button>
       </nav>
       <button id="installBtn" class="ghost hidden">Install</button>
     </header>
@@ -63,6 +64,35 @@
           <div class="canvas-wrap card">
             <canvas id="photoCanvas" width="1000" height="700"></canvas>
             <p id="photoEmpty" class="empty">Open an image to start editing.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-animate" class="panel">
+        <div class="workspace">
+          <div class="toolbar card">
+            <h3>Flipbook</h3>
+            <label>Brush color <input id="aColor" type="color" value="#ffffff"></label>
+            <label>Size <span id="aSizeVal">4</span><input id="aSize" type="range" min="1" max="30" value="4"></label>
+            <label>Onion skin <input id="onion" type="checkbox" checked></label>
+            <label>FPS <input id="fps" type="number" min="1" max="30" value="6" style="width:100%"></label>
+            <div class="btns">
+              <button id="aPrev" class="secondary">Prev</button>
+              <button id="aNext" class="secondary">Next</button>
+            </div>
+            <div class="btns">
+              <button id="aAdd" class="secondary">Add frame</button>
+              <button id="aDup" class="secondary">Duplicate</button>
+              <button id="aDel" class="secondary">Delete</button>
+            </div>
+            <div class="btns">
+              <button id="aPlay" class="primary">Play</button>
+              <button id="aClearFrame" class="secondary">Clear frame</button>
+            </div>
+            <p id="frameInfo" class="hint">Frame 1 / 1</p>
+          </div>
+          <div class="canvas-wrap card">
+            <canvas id="anim" width="800" height="500"></canvas>
           </div>
         </div>
       </section>

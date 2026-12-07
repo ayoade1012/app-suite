@@ -15,6 +15,8 @@
     metronome: ['Metronome', 'Keep time with a precise tempo and accent.'],
     sequencer: ['Drum Sequencer', 'Build simple beats with a 16-step grid.'],
     recorder: ['Recorder', 'Record microphone audio locally and download it.'],
+    piano: ['Piano / Notes', 'Play notes and see frequencies.'],
+    lab: ['Lab / Trainer', 'Noise, binaural beats, tap tempo, and interval training.'],
   };
   $$('#nav .nav-btn').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -336,6 +338,67 @@
     playNote(midi);
     const el=pianoEl.querySelector(`[data-midi="${midi}"]`); if(el){ el.classList.add('on'); setTimeout(()=>el.classList.remove('on'),150); }
   });
+
+  // ---------- Lab / Trainer ----------
+  let noiseNode=null, noiseGain=null;
+  function startNoise(){
+    stopNoise(); const c=ctx();
+    const type=$('noiseType').value;
+    const bufferSize = 2*c.sampleRate;
+    const buffer = c.createBuffer(1, bufferSize, c.sampleRate);
+    const data = buffer.getChannelData(0);
+    if(type==='white'){ for(let i=0;i<bufferSize;i++) data[i]=Math.random()*2-1; }
+    else if(type==='pink'){ let b0=0,b1=0,b2=0,b3=0,b4=0,b5=0,b6=0; for(let i=0;i<bufferSize;i++){ const white=Math.random()*2-1; b0=0.99886*b0+white*0.0555179; b1=0.99332*b1+white*0.0750759; b2=0.96900*b2+white*0.1538520; b3=0.86650*b3+white*0.3104856; b4=0.55000*b4+white*0.5329522; b5=-0.7616*b5-white*0.0168980; data[i]=b0+b1+b2+b3+b4+b5+b6+white*0.5362; data[i]*=0.11; b6=white*0.115926; } }
+    else { let last=0; for(let i=0;i<bufferSize;i++){ const white=Math.random()*2-1; data[i]=(last + (0.02*white))/1.02; last=data[i]; data[i]*=3.5; } }
+    noiseNode = c.createBufferSource(); noiseNode.buffer=buffer; noiseNode.loop=true;
+    noiseGain = c.createGain(); noiseGain.gain.value = Number($('noiseVol').value)/100*0.5;
+    noiseNode.connect(noiseGain).connect(c.destination); noiseNode.start();
+  }
+  function stopNoise(){ if(noiseNode){try{noiseNode.stop();}catch{} try{noiseNode.disconnect();}catch{} } if(noiseGain){try{noiseGain.disconnect();}catch{}} noiseNode=null; noiseGain=null; }
+  $('noiseStart').addEventListener('click', startNoise);
+  $('noiseStop').addEventListener('click', stopNoise);
+  $('noiseVol').addEventListener('input', ()=>{ if(noiseGain) noiseGain.gain.value = Number($('noiseVol').value)/100*0.5; });
+
+  let binL=null, binR=null, binG=null;
+  function startBinaural(){
+    stopBinaural(); const c=ctx();
+    const base=Number($('binBase').value)||200, beat=Number($('binBeat').value)||10;
+    const merger=c.createChannelMerger(2); binG=c.createGain(); binG.gain.value=0.2; merger.connect(binG).connect(c.destination);
+    binL=c.createOscillator(); binR=c.createOscillator(); binL.type='sine'; binR.type='sine';
+    binL.frequency.value=base; binR.frequency.value=base+beat;
+    const gL=c.createGain(), gR=c.createGain(); gL.gain.value=1; gR.gain.value=1;
+    binL.connect(gL).connect(merger,0,0); binR.connect(gR).connect(merger,0,1);
+    binL.start(); binR.start();
+  }
+  function stopBinaural(){ [binL,binR].forEach(n=>{ if(n){try{n.stop();}catch{} try{n.disconnect();}catch{}} }); if(binG){try{binG.disconnect();}catch{}} binL=binR=binG=null; }
+  $('binStart').addEventListener('click', startBinaural);
+  $('binStop').addEventListener('click', stopBinaural);
+
+  // tap tempo
+  let taps=[];
+  $('tapBtn').addEventListener('click', ()=>{ const now=performance.now(); taps.push(now); if(taps.length>6) taps.shift(); if(taps.length>=2){ const diffs=[]; for(let i=1;i<taps.length;i++) diffs.push(taps[i]-taps[i-1]); const avg=diffs.reduce((a,b)=>a+b,0)/diffs.length; const bpm=Math.round(60000/avg); $('tapBpm').textContent=bpm; setBpm(bpm); } });
+  $('tapReset').addEventListener('click', ()=>{ taps=[]; $('tapBpm').textContent='—'; });
+
+  // interval trainer
+  const intervals=[{name:'Minor 2nd',s:1},{name:'Major 2nd',s:2},{name:'Minor 3rd',s:3},{name:'Major 3rd',s:4},{name:'Perfect 4th',s:5},{name:'Tritone',s:6},{name:'Perfect 5th',s:7},{name:'Octave',s:12}];
+  let currentInterval=null;
+  function playInterval(){
+    const base=60 + Math.floor(Math.random()*12); // MIDI
+    currentInterval = intervals[Math.floor(Math.random()*intervals.length)];
+    const c=ctx();
+    [base, base+currentInterval.s].forEach((m,i)=>{
+      const o=c.createOscillator(), g=c.createGain(); o.type='sine'; o.frequency.value=440*Math.pow(2,(m-69)/12);
+      const t=c.currentTime + i*0.7; g.gain.setValueAtTime(0.0001,t); g.gain.exponentialRampToValueAtTime(0.3,t+0.02); g.gain.exponentialRampToValueAtTime(0.0001,t+0.5);
+      o.connect(g).connect(c.destination); o.start(t); o.stop(t+0.55);
+    });
+    $('intResult').textContent='Which interval was it?';
+  }
+  function renderIntervalChoices(){
+    const el=$('intChoices'); el.innerHTML='';
+    intervals.forEach(iv=>{ const b=document.createElement('button'); b.textContent=iv.name; b.onclick=()=>{ if(!currentInterval){ $('intResult').textContent='Press Play interval first.'; return;} if(iv.name===currentInterval.name){ $('intResult').textContent='Correct! '+iv.name; $('intResult').style.color='#4ee6a0'; } else { $('intResult').textContent='Not quite — it was '+currentInterval.name+'. Try again.'; $('intResult').style.color='#ffb4b4'; } }; el.appendChild(b); });
+  }
+  renderIntervalChoices();
+  $('intPlay').addEventListener('click', playInterval);
 
   // ---------- PWA ----------
   if ('serviceWorker' in navigator) {

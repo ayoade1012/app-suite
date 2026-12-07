@@ -1,51 +1,35 @@
 # APK Feature Suite
 
-A set of **9 focused cross-platform apps** (plus a bonus) built from a catalog of 316 APKs found on a local machine. Each app covers one feature category.
+A set of **9 focused cross-platform apps** (plus a bonus) built from a catalog of 316 APKs found on a local machine. Each app covers one feature category and includes the deepened, feasible features from that category.
 
 ## Apps (9 categories)
 
-| Category | App | Features |
+| Category | App | Deepened features |
 |---|---|---|
-| Music/Audio Creation | SoundLab | Tone/frequency generator, metronome, 16-step drum sequencer, mic recorder, piano/notes |
-| Creative/Photo/Video/Art | SketchStudio | Mandala/symmetry drawing, photo editor (filters/adjust/export) |
-| Video/Streaming/Playback | PlayHub | Local video/audio player, playlist, speed/loop, A-B loop, PiP, snapshot, VTT subtitles, visualizer |
-| Productivity/Docs/Reference | DocuHub | Markdown editor/preview, local library, reference notes, reader, export/print |
-| Finance/Trading/Crypto | TradeKit | Position size, risk/reward, PnL, trade journal, watchlist |
-| Sports/Football Games | SquadManager | Squad roster, formation builder, match tracker/stats |
-| Communication/Social | ConnectHub | Contacts, message templates, share/mailto, meeting/link hub |
-| Browsers/VPN/Network | NetKit | Bookmarks/start page, URL encode/decode/parse, fetch tester, network/device info |
-| Utilities/File/Sharing | UtilityHub | File inspector, images-to-PDF/print, text transforms, base64/JSON/SHA-256, color/timestamp |
+| Music/Audio Creation | SoundLab | Tone/frequency generator + sweep + presets, metronome (BPM/beats/accent), 16-step drum sequencer, mic recorder/download, piano keyboard (wave/octave), noise generator (white/pink/brown), binaural beats, tap tempo, interval ear-training quiz |
+| Creative/Photo/Video/Art | SketchStudio | Mandala/symmetry drawing (segments/mirror/undo/export), photo editor (brightness/contrast/saturate/grayscale/blur/hue/rotate-export), flipbook animation (frames, onion skin, FPS, play, duplicate/delete) |
+| Video/Streaming/Playback | PlayHub | Local video/audio player, playlist, speed/loop, A-B loop, PiP, snapshot, VTT subtitles, audio visualizer |
+| Productivity/Docs/Reference | DocuHub | Markdown editor/preview, local doc library, find/replace, checklist mode, word/char/line stats, export/print, text reader, local PDF viewer |
+| Finance/Trading/Crypto | TradeKit | Position size, risk/reward, PnL/return, compound interest, margin/leverage, trade journal + CSV export, watchlist |
+| Sports/Football Games | SquadManager | Squad roster + ratings, random starting XI, formation builder (presets), match tracker with W/D/L/points stats |
+| Communication/Social | ConnectHub | Contacts, vCard export/import, message templates, quick share/mailto, WhatsApp/SMS/Telegram link generators, meeting/link hub |
+| Browsers/VPN/Network | NetKit | Bookmarks/start page, URL encode/decode/parse, fetch tester, browser/network info, download time calculator, HTTP status reference |
+| Utilities/File/Sharing | UtilityHub | File inspector, images-to-PDF/print, text transforms, base64/JSON/SHA-256/UUID, color tool, timestamp converter, password generator, regex tester |
 
 Bonus: **FocusKit** (notes, scan-to-PDF, converters, pomodoro).
 
 ## Cross-platform
 
-- **Web/PWA (all platforms):** works on Linux, Windows, macOS, Android, iOS in any modern browser. Installable as a PWA.
-- **Desktop (Linux/Windows/macOS):** Tauri v2 wrapper in `suite-desktop/` (same model as Poseidon Workbench).
-- **Android/iOS:** PWAs work now; Tauri mobile scaffolding can be added with `npm run tauri android init` / `npm run tauri ios init` (requires Android SDK/NDK and Xcode).
+- **Web/PWA (all platforms):** Linux, Windows, macOS, Android, iOS in any modern browser. Installable as a PWA.
+- **Desktop (Linux/Windows/macOS):** Tauri v2 wrapper in `suite-desktop/` (Poseidon-style) + GitHub Actions build workflow.
+- **Android/iOS:** PWAs work now; native shells can be added via Tauri mobile (`tauri android init` / `tauri ios init`, requires Android SDK/NDK and Xcode).
 
-## Run as web/PWA
-
-```bash
-cd apps
-python3 -m http.server 8765
-# open http://localhost:8765/
-```
-
-## Run desktop (Tauri)
+## Run
 
 ```bash
-cd suite-desktop
-npm install
-npm run tauri dev
+cd apps && python3 -m http.server 8765   # web/PWA
+cd suite-desktop && npm install && npm run tauri dev   # desktop
 ```
-
-Build: `npm run tauri build`
 
 ## Catalog
-
-See `apk-feature-catalog.md` for the source feature inventory (316 APKs scanned, 285 unique app/version entries).
-
-## Notes
-- Clean reimplementations inspired by feature clusters from apps you own; no proprietary code/assets copied.
-- Server-backed categories (messaging, VPN, live streaming/trading) are represented as local/offline-safe toolkits.
+See `apk-feature-catalog.md` (316 APKs scanned, 285 unique, 9 categories). Features are clean reimplementations inspired by owned-app clusters; server-backed/proprietary services are represented by local/offline-safe equivalents.

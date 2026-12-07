@@ -10,6 +10,8 @@
   ['pnlBuy','pnlSell','pnlQty','pnlFee'].forEach(id=>$(id).addEventListener('input',pnl)); pnl();
   function ci(){ const P=n('ciP'), M=n('ciM'), r=n('ciR')/100/12, y=n('ciY'); const months=Math.round(y*12); let bal=P; for(let i=0;i<months;i++){ bal = bal*(1+r)+M; } const contrib=P+M*months; const interest=bal-contrib; $('ciOut').innerHTML=`Final balance: <strong>${bal.toFixed(2)}</strong><br>Contributions: <strong>${contrib.toFixed(2)}</strong><br>Interest: <strong class="good">${interest.toFixed(2)}</strong>`; }
   ['ciP','ciM','ciR','ciY'].forEach(id=>$(id).addEventListener('input',ci)); ci();
+  function margin(){ const v=n('mVal'), l=n('mLev')||1; $('mOut').innerHTML=`Required margin: <strong>${(v/l).toFixed(2)}</strong><br>Exposure: <strong>${v.toFixed(2)}</strong><br>Leverage: <strong>${l}x</strong>`; }
+  ['mVal','mLev'].forEach(id=>$(id).addEventListener('input',margin)); margin();
 
   const JKEY='tradekit.journal.v1'; let journal=JSON.parse(localStorage.getItem(JKEY)||'[]');
   function saveJ(){ localStorage.setItem(JKEY,JSON.stringify(journal)); }
@@ -19,6 +21,7 @@
     d.querySelector('button').onclick=()=>{ journal.splice(i,1); saveJ(); renderJ(); }; el.appendChild(d);
   }); }
   $('addTrade').addEventListener('click', ()=>{ const pair=$('jPair').value.trim(); if(!pair) return; journal.push({pair,side:$('jSide').value,entry:Number($('jEntry').value),exit:Number($('jExit').value)||null,notes:$('jNotes').value.trim(),ts:Date.now()}); saveJ(); renderJ(); ['jPair','jEntry','jExit','jNotes'].forEach(id=>$(id).value=''); });
+  const exportBtn=document.createElement('button'); exportBtn.className='secondary'; exportBtn.textContent='Export CSV'; exportBtn.style.marginTop='10px'; exportBtn.onclick=()=>{ const rows=[['pair','side','entry','exit','notes','time'], ...journal.map(j=>[j.pair,j.side,j.entry,j.exit||'',(j.notes||'').replace(/,/g,';'),new Date(j.ts).toISOString()])]; const csv=rows.map(r=>r.join(',')).join('\n'); const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'})); a.download='trade-journal.csv'; a.click(); }; $('journalList').after(exportBtn);
   renderJ();
 
   const WKEY='tradekit.watch.v1'; let watch=JSON.parse(localStorage.getItem(WKEY)||'["BTCUSD","ETHUSD","EURUSD","XAUUSD"]');

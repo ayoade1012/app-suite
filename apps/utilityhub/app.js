@@ -26,11 +26,13 @@
   $('b64d').addEventListener('click', ()=>{ try{$('cOut').textContent=decodeURIComponent(escape(atob($('cIn').value)));}catch(e){$('cOut').textContent='Error: '+e.message;} });
   $('jsonf').addEventListener('click', ()=>{ try{$('cOut').textContent=JSON.stringify(JSON.parse($('cIn').value),null,2);}catch(e){$('cOut').textContent='JSON error: '+e.message;} });
   $('hash').addEventListener('click', async ()=>{ const buf=await crypto.subtle.digest('SHA-256', new TextEncoder().encode($('cIn').value)); const hex=[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join(''); $('cOut').textContent=hex; });
+  $('uuid').addEventListener('click', ()=>{ $('cOut').textContent = crypto.randomUUID ? crypto.randomUUID() : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0; return (c==='x'?r:(r&0x3|0x8)).toString(16);}); });
 
   function showColor(){ const v=$('color').value; const r=parseInt(v.slice(1,3),16), g=parseInt(v.slice(3,5),16), b=parseInt(v.slice(5,7),16); $('colorOut').textContent=`HEX: ${v}\nRGB: rgb(${r}, ${g}, ${b})`; $('colorOut').style.borderLeft=`8px solid ${v}`; }
   $('color').addEventListener('input', showColor); showColor();
   $('tsConv').addEventListener('click', ()=>{ const v=$('tsIn').value.trim(); if(!v) return; let d; if(/^\d+$/.test(v)) d=new Date(Number(v)); else d=new Date(v); if(isNaN(d.getTime())){ $('tsOut').textContent='Invalid date.'; return;} $('tsOut').textContent=`ISO: ${d.toISOString()}\nLocal: ${d.toString()}\nUnix ms: ${d.getTime()}`; });
   $('pwGen').addEventListener('click', ()=>{ const n=Math.max(6,Math.min(64,Number($('pwLen').value)||16)); const chars='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%^&*()-_=+'; let out=''; const a=new Uint32Array(n); crypto.getRandomValues(a); for(let i=0;i<n;i++) out+=chars[a[i]%chars.length]; $('pwOut').textContent=out; });
+  $('reRun').addEventListener('click', ()=>{ try{ const re=new RegExp($('rePat').value, $('reFlags').value); const t=$('reText').value; const matches=[...t.matchAll(new RegExp(re.source, re.flags.includes('g')?re.flags:re.flags+'g'))]; $('reOut').textContent = matches.length ? matches.map((m,i)=>`${i+1}: "${m[0]}" @${m.index}`).join('\n') : 'No matches.'; }catch(e){ $('reOut').textContent='Regex error: '+e.message; } });
 
   if('serviceWorker' in navigator) window.addEventListener('load', ()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 })();

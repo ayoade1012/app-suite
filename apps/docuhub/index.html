@@ -16,6 +16,7 @@
         <div><label class="hint">Markdown / text</label><textarea id="docBody" placeholder="Write here..."></textarea></div>
         <div><label class="hint">Preview</label><div id="preview" class="preview"></div></div>
       </div>
+      <div class="row wrap" style="margin-top:10px"><input id="findText" class="title" placeholder="Find..." style="margin:0;max-width:220px"><input id="replaceText" class="title" placeholder="Replace..." style="margin:0;max-width:220px"><button id="doReplace" class="secondary">Replace all</button><label class="check" style="display:flex;gap:8px;align-items:center;color:var(--muted)"><input id="checkMode" type="checkbox"> Checklist mode</label></div>
       <div class="row between"><span id="stats" class="hint">0 words · 0 chars</span><div class="row"><button id="exportTxt" class="secondary">Export .txt</button><button id="printDoc" class="secondary">Print / PDF</button></div></div>
     </div>
   </div>
@@ -30,9 +31,11 @@
       <div class="row" style="margin-top:10px"><input id="refKey" class="title" placeholder="Term"/><input id="refVal" class="title" placeholder="Note / definition"/></div>
       <button id="addRef" class="primary" style="margin-top:10px">Add reference</button>
     </div>
-    <div class="card"><h3>Reader (text file)</h3>
-      <label class="file secondary">Open .txt/.md<input id="readFile" type="file" accept=".txt,.md,.csv,.json,text/*" hidden></label>
-      <pre id="reader" class="preview" style="min-height:300px;white-space:pre-wrap"></pre>
+    <div class="card"><h3>Reader / PDF Viewer</h3>
+      <div class="row"><label class="file secondary">Open text file<input id="readFile" type="file" accept=".txt,.md,.csv,.json,text/*" hidden></label>
+      <label class="file secondary">Open PDF<input id="pdfFile" type="file" accept="application/pdf" hidden></label></div>
+      <pre id="reader" class="preview" style="min-height:220px;white-space:pre-wrap"></pre>
+      <iframe id="pdfFrame" style="width:100%;min-height:420px;border:1px solid #3d4a70;border-radius:10px;margin-top:10px;background:#141a2c"></iframe>
     </div>
   </div>
 </section>

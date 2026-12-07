@@ -24,6 +24,7 @@
         <button class="nav-btn" data-tab="sequencer">Drum Sequencer</button>
         <button class="nav-btn" data-tab="recorder">Recorder</button>
         <button class="nav-btn" data-tab="piano">Piano</button>
+        <button class="nav-btn" data-tab="lab">Lab / Trainer</button>
       </nav>
       <div class="side-note">
         <strong>Offline-ready PWA.</strong>
@@ -175,6 +176,32 @@
           <div id="piano" class="piano"></div>
           <p class="hint">Play with mouse/touch or keyboard keys (A W S E D F T G Y H U J K). Inspired by music instrument/training apps.</p>
           <div id="noteReadout" class="hint" style="margin-top:10px">Note: —</div>
+        </div>
+      </section>
+
+      <section class="panel" id="tab-lab">
+        <div class="grid two">
+          <div class="card">
+            <h3>Noise Generator</h3>
+            <div class="row actions"><button id="noiseStart" class="primary">Play noise</button><button id="noiseStop" class="secondary">Stop</button></div>
+            <label class="stack">Type<select id="noiseType"><option value="white">White</option><option value="pink">Pink</option><option value="brown">Brown</option></select></label>
+            <label class="stack">Volume<input id="noiseVol" type="range" min="0" max="100" value="20"></label>
+            <h3 style="margin-top:18px">Binaural Beats</h3>
+            <label class="stack">Base frequency (Hz)<input id="binBase" type="number" value="200"></label>
+            <label class="stack">Beat (Hz difference)<input id="binBeat" type="number" value="10"></label>
+            <div class="row actions"><button id="binStart" class="primary">Start</button><button id="binStop" class="secondary">Stop</button></div>
+            <p class="hint">Use headphones for binaural beats.</p>
+          </div>
+          <div class="card">
+            <h3>Tap Tempo</h3>
+            <div class="bpm-display"><span id="tapBpm">—</span><small>BPM</small></div>
+            <div class="row actions"><button id="tapBtn" class="primary">Tap</button><button id="tapReset" class="secondary">Reset</button></div>
+            <h3 style="margin-top:18px">Interval Trainer</h3>
+            <p class="hint">Hear two notes and guess the interval.</p>
+            <div class="row actions"><button id="intPlay" class="primary">Play interval</button></div>
+            <div id="intChoices" class="presets" style="margin-top:10px"></div>
+            <p id="intResult" class="hint"></p>
+          </div>
         </div>
       </section>
     </main>
