@@ -1,5 +1,10 @@
 # App Suite
 
+[![Open App Suite](https://img.shields.io/badge/Open-App%20Suite-2ea44f?style=for-the-badge)](https://ayoade1012.github.io/app-suite/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue?style=flat-square)](https://ayoade1012.github.io/app-suite/)
+
+**Live PWA:** https://ayoade1012.github.io/app-suite/
+
 A set of **9 focused cross-platform apps** (plus a bonus) built from a catalog of 316 APKs found on a local machine. Each app covers one feature category and includes the deepened, feasible features from that category.
 
 ## Apps (9 categories)
