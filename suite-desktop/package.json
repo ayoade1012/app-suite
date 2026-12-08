@@ -1,7 +1,7 @@
 {
   "name": "app-suite",
   "private": true,
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "scripts": {
     "dev": "python3 -m http.server 1420 --directory ../apps",
