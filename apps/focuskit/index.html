@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<a class="home-link" href="../index.html" style="position:fixed;top:10px;left:10px;z-index:9999;background:#111827cc;color:#fff;padding:8px 12px;border-radius:10px;text-decoration:none;font:600 13px/1 system-ui;border:1px solid #ffffff22;backdrop-filter:blur(6px)">← Home</a>
+<a class="home-link" href="../index.html" style="position:fixed;bottom:14px;left:14px;z-index:9999;background:#111827d8;color:#fff;padding:8px 12px;border-radius:10px;text-decoration:none;font:600 13px/1 system-ui;border:1px solid #ffffff22;backdrop-filter:blur(6px);box-shadow:0 4px 14px rgba(0,0,0,.25)">← Home</a>
   <div class="app">
     <header class="top">
       <div class="brand"><span class="logo">▣</span><div><h1>FocusKit</h1><p>Notes, scan, and quick tools</p></div></div>
@@ -23,7 +23,7 @@
       <section id="tab-notes" class="panel active">
         <div class="workspace">
           <div class="card list-pane">
-            <div class="row between"><h3>Notes</h3><button id="newNote" class="primary">New note</button></div>
+            <div class="row between"><h3>Notes</h3><div class="row"><button id="exportNotes" class="secondary">Export</button><button id="newNote" class="primary">New note</button></div></div>
             <div id="notesList" class="notes-list"></div>
           </div>
           <div class="card editor-pane">

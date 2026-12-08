@@ -39,6 +39,7 @@
     n.title=$('noteTitle').value.trim()||'Untitled'; n.body=$('noteBody').value; n.updated=Date.now();
     saveNotes(); renderNotes(); $('noteMeta').textContent='Saved ' + new Date(n.updated).toLocaleString();
   });
+  $('exportNotes').addEventListener('click', ()=>{ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([JSON.stringify(notes,null,2)],{type:'application/json'})); a.download='focuskit-notes.json'; a.click(); });
   $('deleteNote').addEventListener('click', ()=>{
     if(!activeId) return;
     notes = notes.filter(n=>n.id!==activeId); activeId=null;

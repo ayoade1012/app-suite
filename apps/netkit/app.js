@@ -6,6 +6,8 @@
   function saveB(){localStorage.setItem(BK,JSON.stringify(bookmarks));}
   function renderB(){ const el=$('bookmarks'); el.innerHTML=''; bookmarks.forEach((b,i)=>{ const d=document.createElement('div'); d.className='item'; d.innerHTML=`<div><strong>${esc(b.name)}</strong><div class="hint"><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.url)}</a></div></div><button class="secondary">Remove</button>`; d.querySelector('button').onclick=()=>{bookmarks.splice(i,1);saveB();renderB();}; el.appendChild(d); }); }
   $('addB').addEventListener('click', ()=>{ const name=$('bName').value.trim(), url=$('bUrl').value.trim(); if(!name||!url) return; bookmarks.push({name,url}); saveB(); renderB(); $('bName').value=''; $('bUrl').value=''; });
+  $('exportB').addEventListener('click', ()=>{ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([JSON.stringify(bookmarks,null,2)],{type:'application/json'})); a.download='netkit-bookmarks.json'; a.click(); });
+  $('importB').addEventListener('change', async e=>{ const f=e.target.files[0]; if(!f) return; try{ const d=JSON.parse(await f.text()); if(Array.isArray(d)){ bookmarks=d.concat(bookmarks); saveB(); renderB(); } }catch(err){ alert('Import failed'); } e.target.value=''; });
   renderB();
   $('enc').addEventListener('click', ()=>{ $('urlOut').textContent=encodeURIComponent($('urlIn').value); });
   $('dec').addEventListener('click', ()=>{ try{$('urlOut').textContent=decodeURIComponent($('urlIn').value);}catch(e){$('urlOut').textContent='Decode error: '+e.message;} });

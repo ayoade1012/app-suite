@@ -3,7 +3,7 @@
 <meta name="theme-color" content="#171a24"/><title>DocuHub</title>
 <link rel="manifest" href="manifest.webmanifest"/><link rel="stylesheet" href="style.css"/>
 </head><body>
-<a class="home-link" href="../index.html" style="position:fixed;top:10px;left:10px;z-index:9999;background:#111827cc;color:#fff;padding:8px 12px;border-radius:10px;text-decoration:none;font:600 13px/1 system-ui;border:1px solid #ffffff22;backdrop-filter:blur(6px)">← Home</a>
+<a class="home-link" href="../index.html" style="position:fixed;bottom:14px;left:14px;z-index:9999;background:#111827d8;color:#fff;padding:8px 12px;border-radius:10px;text-decoration:none;font:600 13px/1 system-ui;border:1px solid #ffffff22;backdrop-filter:blur(6px);box-shadow:0 4px 14px rgba(0,0,0,.25)">← Home</a>
 <div class="app">
 <header class="top"><div class="brand"><span class="logo">▤</span><div><h1>DocuHub</h1><p>Docs, notes & reference</p></div></div>
 <nav class="tabs"><button class="tab active" data-tab="editor">Editor</button><button class="tab" data-tab="library">Library</button><button class="tab" data-tab="reference">Reference</button></nav></header>
@@ -23,7 +23,7 @@
   </div>
 </section>
 <section id="tab-library" class="panel">
-  <div class="card"><div class="row between"><h3>Saved documents</h3><span class="hint">Stored locally</span></div><div id="docList" class="list"></div></div>
+  <div class="card"><div class="row between"><h3>Saved documents</h3><div class="row"><button id="exportAllDocs" class="secondary">Export all</button><label class="file secondary">Import<input id="importDocs" type="file" accept=".json" hidden></label></div></div><div id="docList" class="list"></div></div>
 </section>
 <section id="tab-reference" class="panel">
   <div class="grid">

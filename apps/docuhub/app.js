@@ -42,6 +42,8 @@
   $('addRef').addEventListener('click', ()=>{ const k=$('refKey').value.trim(), v=$('refVal').value.trim(); if(!k||!v) return; refs.unshift({k,v}); saveRefs(); renderRefs(); $('refKey').value=''; $('refVal').value=''; });
   renderRefs();
   $('readFile').addEventListener('change', async e=>{ const f=e.target.files[0]; if(!f) return; $('reader').textContent = await f.text(); e.target.value=''; });
+  $('exportAllDocs').addEventListener('click', ()=>{ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([JSON.stringify(docs,null,2)],{type:'application/json'})); a.download='docuhub-docs.json'; a.click(); });
+  $('importDocs').addEventListener('change', async e=>{ const f=e.target.files[0]; if(!f) return; try{ const incoming=JSON.parse(await f.text()); if(Array.isArray(incoming)){ docs=incoming.concat(docs); saveAll(); renderList(); alert('Imported '+incoming.length+' docs.'); } }catch(err){ alert('Import failed: '+err.message);} e.target.value=''; });
   $('pdfFile').addEventListener('change', e=>{ const f=e.target.files[0]; if(!f) return; const url=URL.createObjectURL(f); $('pdfFrame').src=url; e.target.value=''; });
   renderPreview(); renderList();
   if('serviceWorker' in navigator) window.addEventListener('load', ()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
