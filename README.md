@@ -27,13 +27,32 @@ Bonus: **FocusKit** (notes, scan-to-PDF, converters, pomodoro).
 
 - **Web/PWA (all platforms):** Linux, Windows, macOS, Android, iOS in any modern browser. Installable as a PWA.
 - **Desktop (Linux/Windows/macOS):** Tauri v2 wrapper in `suite-desktop/` (Poseidon-style) + GitHub Actions build workflow.
-- **Android/iOS:** PWAs work now; native shells can be added via Tauri mobile (`tauri android init` / `tauri ios init`, requires Android SDK/NDK and Xcode).
+- **Android:** Tauri Android project is included (`suite-desktop/src-tauri/gen/android/`). Build locally with Android SDK/NDK set, or use the `Build Android` GitHub Actions workflow.
+- **iOS:** PWA works now. On macOS + Xcode, run `npm run tauri ios init` in `suite-desktop/` then `npm run tauri ios dev/build`.
 
 ## Run
 
 ```bash
 cd apps && python3 -m http.server 8765   # web/PWA
 cd suite-desktop && npm install && npm run tauri dev   # desktop
+```
+
+### Mobile (Android)
+```bash
+cd suite-desktop
+export ANDROID_HOME=/path/to/Android/Sdk
+export NDK_HOME=$ANDROID_HOME/ndk/<version>
+npm install
+npm run tauri android init   # already generated in repo
+npm run tauri android dev    # or: npm run tauri android build -- --apk true
+```
+
+### Mobile (iOS, on macOS)
+```bash
+cd suite-desktop
+npm install
+npm run tauri ios init
+npm run tauri ios dev
 ```
 
 ## Catalog
